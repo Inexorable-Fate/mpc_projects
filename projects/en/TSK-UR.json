@@ -1,0 +1,1119 @@
+{
+  "version": 5,
+  "projectIds": {
+    "8CEC85EF0CD36D567A50EE7821C814ED6A7B09812BE430FBB185A099F39689D6022F43B2A8091257": "TSK-Un-REDACTED]",
+    "B69FB8950ED20C7967CB950E2AEDE9D06E14F71F8C046EC35C9187222A33B4790CCA5B6E25AF9593": "TSK-UR minicards",
+    "05D4A9402F7B61BDC53F89D2D81E8E42B603D3A9E90843539A4CD51449E4A0F871B5BB0024BDC5BF": "TSK-UR Scenario cards no #s"
+  },
+  "name": "The Scarlet Keys Un-[REDACTED]",
+  "description": "Created for Arkham Con ’26 and featuring both single-group and epic-multiplayer modes, The Turning Gear has investigators facing worldwide chaos as a powerful paradimensional artefact, the eponymous Turning Gear, spins out of control.",
+  "artist": "Andy Gershuny",
+  "info": "Encounter cards require The Scarlet Keys campaign. The Red-Gloved Man investigator is playable with any content except The Scarlet Keys.",
+  "website": "",
+  "cardsLink": "https://drive.google.com/drive/folders/15O_mHwf-wiBwJxoz4CLg4__OTaVjncG6?usp=drive_link",
+  "scenarioCount": 0,
+  "investigatorCount": 1,
+  "authors": [
+    "Josh Parrish (dalarpguy)"
+  ],
+  "statuses": [
+    "Finished",
+    "Project Available",
+    "High Res"
+  ],
+  "tags": [
+    "Rework",
+    "Investigator(s)"
+  ],
+  "options": [
+    {
+      "name": "The Red-Gloved Man Investigator",
+      "parts": [
+        {
+          "name": "Investigator & signatures",
+          "cards": [
+            {
+              "id": "8f34bf72-3125-4871-b0c3-8d2d161f7421",
+              "count": 1,
+              "front": {
+                "Name": "001-The Red-Gloved Man-1.png",
+                "ID": "6E0EEE287B03B70B1FA2882F0570D793",
+                "SourceID": "ACD70DBD99C576D37A7F745C1B0BA8D4CBEFFDCC",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "001-The Red-Gloved Man-2.png",
+                "ID": "AAB58C8AD52DBF9372927EA78906D2CD",
+                "SourceID": "AF31C7C156DDC0D59994DE8E6C3140AE9898FF9C",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "3af8a3a0-759f-44d9-8755-dd5192ab91ab",
+              "count": 1,
+              "front": {
+                "Name": "002-Plots Within Plots-1.png",
+                "ID": "2B11C9CC3A64466A225CAB15F8811672",
+                "SourceID": "A52741937142C7E67F84D1E9EF21B0B929951946",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "002-Plots Within Plots-2.png",
+                "ID": "576A407EE1085105F1269ECDA1DB165D",
+                "SourceID": "78C46A6E7B1F5D00590B809DEF209D702F65A3B1",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "fa590434-1c2b-499c-9362-072a9ab11970",
+              "count": 1,
+              "front": {
+                "Name": "003-Caught in Your Own Web-1.png",
+                "ID": "CB2455ADE12A1FA8DDFB78C2728F1F36",
+                "SourceID": "A91483300FD8D1FEE50C32329D5F648F19A94C6C",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "003-Caught in Your Own Web-2.png",
+                "ID": "576A407EE1085105F1269ECDA1DB165D",
+                "SourceID": "78C46A6E7B1F5D00590B809DEF209D702F65A3B1",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            }
+          ],
+          "code": "C380050185D1C1AF"
+        },
+        {
+          "name": "Minicard",
+          "cards": [
+            {
+              "id": "824d1d6f-8d7a-48bc-94ee-4851a780a939",
+              "count": 1,
+              "front": {
+                "Name": "RGM Minicard-1.png",
+                "ID": "905E83BCF7805F5F245F9D3156728C55",
+                "SourceID": "080E0FE725D28E4D9E3B8DCEF8D0E44BEA844571",
+                "Exp": "png",
+                "Width": 1194,
+                "Height": 1644
+              },
+              "back": {
+                "Name": "RGM Minicard-2.png",
+                "ID": "2B7054E0D9A873B529342B15C2AB4B57",
+                "SourceID": "BD42FC6B2454DD451D83474F2F8002EFD7DF7FEF",
+                "Exp": "png",
+                "Width": 1194,
+                "Height": 1644
+              }
+            }
+          ],
+          "code": "CA7C88A094DDABB0"
+        }
+      ]
+    },
+    {
+      "name": "The Scarlet Keys Un-[REDACTED]",
+      "parts": [
+        {
+          "name": "TSK-UR standard-sized encounter cards",
+          "cards": [
+            {
+              "id": "c016cdf5-4a9d-41f1-97eb-c22bfb250866",
+              "count": 1,
+              "front": {
+                "Name": "004-Riddles and Rain-1.png",
+                "ID": "0D3FF850BE7746F385A4D429730208CC",
+                "SourceID": "021B5513B27D1203E1DA1AD5AAB0D951EDBD6555",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "004-Riddles and Rain-2.png",
+                "ID": "659AF9303BA2B665C9F6D12EB1303BEB",
+                "SourceID": "ED50DD7782CE066243DB1E2513C6300D6BF83015",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "f8801112-8940-497d-b5a8-c2f43d46fd61",
+              "count": 1,
+              "front": {
+                "Name": "005-Dead Heat-1.png",
+                "ID": "74A873FC5B41871FDED8E6A20518587C",
+                "SourceID": "8683675D9C5B72F5F028B37E0C47C18C5B0C8DEB",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "005-Dead Heat-2.png",
+                "ID": "A89C443077490306FA9DE8B5D6F6BC5E",
+                "SourceID": "0F30DA86CFD21F1B3B9EC8757D15C8AAEB2170F9",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "9af51110-2166-475a-827f-b2577dbaa2e9",
+              "count": 1,
+              "front": {
+                "Name": "006-Sanguine Shadows-1.png",
+                "ID": "64B8A6D7DA058C38272682B0A9E23347",
+                "SourceID": "7F2B96FD9169F942DC80587C8375DF220C79B07B",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "006-Sanguine Shadows-2.png",
+                "ID": "6A836E5756CF5BCD88354EA9AFA8C6BC",
+                "SourceID": "3513ABCCF9FC499AECCC00DAFF027ADE50A67C71",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "0b46fabd-c9b0-4fe3-b8f7-bfed32181d92",
+              "count": 1,
+              "front": {
+                "Name": "007-La Chica Roja-1.png",
+                "ID": "9DACFAF1A448EF330FF42DF0E63A7F03",
+                "SourceID": "DD322CF173FE7DDFA3C50A3BAB4591337C6989BC",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "f36de91a-8503-4aa8-a338-558ec961ecbc",
+              "count": 1,
+              "front": {
+                "Name": "008-Dealings in the Dark-1.png",
+                "ID": "74D153A80CE2C6B443AA54C638CD31B0",
+                "SourceID": "EB8B13AD4B248201E0F70D73D427759DBCA22858",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "008-Dealings in the Dark-2.png",
+                "ID": "7CB01B8DDDB076AAF6CD3B85881C9AB4",
+                "SourceID": "766FCF5080F798B81CE9FCB86031C520EFA87E00",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "1478b70a-324f-4260-936e-7cc59bd87a19",
+              "count": 1,
+              "front": {
+                "Name": "009-Dancing Mad-1.png",
+                "ID": "DDBDED75D17DC4F25509C5B08C9B29E8",
+                "SourceID": "DBDEDDCE032566944F432A28AE1799D99E86C8D7",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "009-Dancing Mad-2.png",
+                "ID": "659AF9303BA2B665C9F6D12EB1303BEB",
+                "SourceID": "ED50DD7782CE066243DB1E2513C6300D6BF83015",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "de4a3105-ca04-4e92-9a1a-d478f78d9bbf",
+              "count": 1,
+              "front": {
+                "Name": "010-On Thin Ice-1.png",
+                "ID": "87EC3E0B50381338EEE202726931AD56",
+                "SourceID": "C960597F62BBB846D74571EF62E5DA390DDC0C11",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "010-On Thin Ice-2.png",
+                "ID": "DB4647A283A025BBD36E16F6DD898A65",
+                "SourceID": "FEE0F9E5A0DF76AA7287C16D63A85DD2E465F459",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "6737e9f8-d740-45b8-a2eb-6ea068c3dee5",
+              "count": 1,
+              "front": {
+                "Name": "011-Dogs of War-1.png",
+                "ID": "12AA66894F4260A00032E908CA8A698D",
+                "SourceID": "19B7B31E36F92919C4791079FF408F65C0086877",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "011-Dogs of War-2.png",
+                "ID": "659AF9303BA2B665C9F6D12EB1303BEB",
+                "SourceID": "ED50DD7782CE066243DB1E2513C6300D6BF83015",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "82b7a93a-d11c-420d-a9fa-8bf2cbbe1ef1",
+              "count": 1,
+              "front": {
+                "Name": "012-Key Locus-1.png",
+                "ID": "B769CC6D32ACF3B92BFAA952ACDF501C",
+                "SourceID": "0A99BD6C6CCDC4EC620E1049BB0B54D1CEB73673",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "012-Key Locus-2.png",
+                "ID": "59DEA2C17241FD5509BEB19740BA3E3D",
+                "SourceID": "4A816EB168F09A783648F852C22EC32452D12A03",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "2722c99f-7e51-4675-b3dd-284a66014a77",
+              "count": 1,
+              "front": {
+                "Name": "013-Key Locus-1.png",
+                "ID": "02BC3E1BA4A75AD2B63BB1D4AA41F245",
+                "SourceID": "E75FEB12B9214383F180E619E41FDB1FDF4D527D",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "013-Key Locus-2.png",
+                "ID": "D3EA7D67B3FAB90470787BD820722602",
+                "SourceID": "06DB7A254284A58E33BC221C33F63BF8DB4A89D7",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "b19930f1-2552-4343-b4c2-27c01cf9df91",
+              "count": 1,
+              "front": {
+                "Name": "014-Key Locus-1.png",
+                "ID": "FBE2A3A39DEE57340F86483D879D486B",
+                "SourceID": "B7A846C69A0C1D6951C68343A4842D5A764DEA4E",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "014-Key Locus-2.png",
+                "ID": "C7517150FDD3C88273E39C6BBEBE7093",
+                "SourceID": "B9E75D12167E6EF0B0FC527EECAD0C693683EBD1",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "2b4c6501-4786-4d09-a005-ba283cfaf1f1",
+              "count": 1,
+              "front": {
+                "Name": "015-Key Locus-1.png",
+                "ID": "C19A90C84EE916501BF140FD5286F162",
+                "SourceID": "E4565153C10DF1F3BCB7C7A0FB77FF62D55EC6D4",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "015-Key Locus-2.png",
+                "ID": "63F677DF24F688D75C725E1B37DCE53F",
+                "SourceID": "52B5290A7D52A3E88648BB981A3C84DD77ADB4EF",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "6e96b799-3658-4772-a5e1-b9ffa15c82cd",
+              "count": 1,
+              "front": {
+                "Name": "016-Shades of Suffering-1.png",
+                "ID": "A24534FEE7897417C1C4E5EBC371EF16",
+                "SourceID": "63F7A6FE0FCA1DA069F22911C3F8AD4D1B00FCF1",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "016-Shades of Suffering-2.png",
+                "ID": "2FFA5AD42BAC70EF9B7A67854967792E",
+                "SourceID": "CA06FDA77BCBC484337A1057D19F17E9B843D310",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "54c0dd1e-0bd8-4d39-b3dc-557ae150868a",
+              "count": 1,
+              "front": {
+                "Name": "017-Tzu San Niang-1.png",
+                "ID": "E1578C75E007AE55B5F1F142156A7258",
+                "SourceID": "9926565888BA350FCA4ACC6E193F58E72101844A",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "017-Tzu San Niang-2.png",
+                "ID": "576A407EE1085105F1269ECDA1DB165D",
+                "SourceID": "78C46A6E7B1F5D00590B809DEF209D702F65A3B1",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "a522b7fc-4f37-4cbb-aa3b-524be593b3e1",
+              "count": 1,
+              "front": {
+                "Name": "018-Without a Trace-1.png",
+                "ID": "170481523DAD50226D136055017441C9",
+                "SourceID": "0274295F0D1C24AC0E7CB972B377270D5A3C7326",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "018-Without a Trace-2.png",
+                "ID": "659AF9303BA2B665C9F6D12EB1303BEB",
+                "SourceID": "ED50DD7782CE066243DB1E2513C6300D6BF83015",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "3943c9f8-d478-4da2-8327-db0db1f12670",
+              "count": 1,
+              "front": {
+                "Name": "019-Congress of Keys-1.png",
+                "ID": "52FE78EE25C6D195433BDC29DF1A2D80",
+                "SourceID": "45483F2092190A1AFD86C171F99A162673EEA508",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "019-Congress of Keys-2.png",
+                "ID": "659AF9303BA2B665C9F6D12EB1303BEB",
+                "SourceID": "ED50DD7782CE066243DB1E2513C6300D6BF83015",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "3bcaf35e-b1a6-4f34-8e1e-020966d260fb",
+              "count": 2,
+              "front": {
+                "Name": "020-Paracausal Fragment-x2-1.png",
+                "ID": "40409F0A51CC6D92A5A7E52341EA5BAB",
+                "SourceID": "373B4FDF6FB6EB060840739BC1E9F0F5A6EA6A24",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "bf7b0453-956b-4de9-be20-38bceed26eeb",
+              "count": 2,
+              "front": {
+                "Name": "021-Hidden Conspiracy-x2-1.png",
+                "ID": "B20B5649E844018427CEF9DB90E7B994",
+                "SourceID": "ED3E2A78B426E6D08BADD694CC0B8A2433F16E0D",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "5539c4e6-c3ad-44e5-9b06-1bfe5a29c447",
+              "count": 2,
+              "front": {
+                "Name": "022-Twisting Shadows-x2-1.png",
+                "ID": "7408AF0AF82303DFD58F5506C61A0CD5",
+                "SourceID": "F46BFD7AF57D90623E7938D94BD5B8D715104636",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "751a1970-06fb-4c44-8050-35909f939aa5",
+              "count": 2,
+              "front": {
+                "Name": "023-Intrusive Thoughts-x2-1.png",
+                "ID": "C5B81E844ED895B1B42D699527C0AFDC",
+                "SourceID": "C734CF814F55ECB12D3C66078FCD7A00AE5102E7",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "5542e369-3c52-4c68-aa4a-ed3034cb5570",
+              "count": 2,
+              "front": {
+                "Name": "024-Sudden Obsession-x2-1.png",
+                "ID": "686D81A54AFE17DE63939E4ED42D547D",
+                "SourceID": "13BE0C8FB5B195411529E5153A1517704D29D031",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "222b60f2-78ec-496a-a8fc-4552b2bb655d",
+              "count": 2,
+              "front": {
+                "Name": "025-The Beyonds Grasp-x2-1.png",
+                "ID": "FD125B703B1A1D0E3476FF2DB012129E",
+                "SourceID": "E990F50700E8F3A64F393E45518F0D68FB501B10",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "228275ec-054a-485f-b1c6-ee7ec1af73fb",
+              "count": 2,
+              "front": {
+                "Name": "026-Paracausal Destroyer-x2-1.png",
+                "ID": "6EAF6062AB81A1D43A771F2B4F8DECF8",
+                "SourceID": "5F00F33988C85CE42A73047066A224C8A3A02A72",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "44c64ac1-c728-46ef-b2b5-b781100631a1",
+              "count": 2,
+              "front": {
+                "Name": "027-Paracausal Void-x2-1.png",
+                "ID": "99A56BC942414A96D431476FCEB757B4",
+                "SourceID": "1B4E3B7468F2820BBD60F4CC4A8B8ACC69A14FD1",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "0205498d-b162-48a3-ad33-a4719842160a",
+              "count": 2,
+              "front": {
+                "Name": "028-Outsiders Veil-x2-1.png",
+                "ID": "2F17A69DB87D0585BCB160F4CACA22E4",
+                "SourceID": "CE9BAE4649F4ECB0D51E0F17C36726D4269B3683",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "cd463e5a-b94d-40ef-a208-152a98266455",
+              "count": 2,
+              "front": {
+                "Name": "029-Paracausal Annihilation-x2-1.png",
+                "ID": "DAC1BBE36E8AF2A32ECF24CAE9090FFD",
+                "SourceID": "73A34F3ADE54438F3E8937D578E1285297A4CDA1",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "aaf26acb-eae7-4bf0-9c06-051e6a9d3ee8",
+              "count": 1,
+              "front": {
+                "Name": "030-Apophenia-1.png",
+                "ID": "BFF3B69487A108E0A4332FB7FD0D08E0",
+                "SourceID": "1E1B81CB6DE92CC383B241B43AAB9CBCB6953700",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "410046e0-2d92-4780-8da4-0af5aae0825a",
+              "count": 1,
+              "front": {
+                "Name": "031-Pareidolia-1.png",
+                "ID": "5841E627FDDAD6C83CA998DAD459D361",
+                "SourceID": "EA523D130AD2145031616237781D0809BFD8B912",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            }
+          ],
+          "code": "C380050185D1C1AF"
+        },
+        {
+          "name": "Living Shadows concealed minicards",
+          "cards": [
+            {
+              "id": "8b8e8483-cd86-44cb-b34e-e56bd1f4c0f0",
+              "count": 1,
+              "front": {
+                "Name": "Living Shadows 01 - Damaged Legend-1.png",
+                "ID": "5DFABA4A5AEA017DAE33230D6EA46484",
+                "SourceID": "D8121EB93AC1C043A71C47E7C0C38D694ED12017",
+                "Exp": "png",
+                "Width": 1119,
+                "Height": 1639
+              },
+              "back": {
+                "Name": "miniback.jpg",
+                "ID": "67354A23C7EC3513D70B47AF69DEA388",
+                "SourceID": "09BF1742116D258699951D2CB4A3907446269045",
+                "Exp": "jpg",
+                "Width": 1110,
+                "Height": 1632
+              }
+            },
+            {
+              "id": "82db36d3-56e9-42a9-950f-0139ce39ef59",
+              "count": 1,
+              "front": {
+                "Name": "Living Shadows 02 - Cut-Out-1.png",
+                "ID": "2F91024BFDDD662F1DF8EC6F2962FC35",
+                "SourceID": "269F3C28F63C2A419A451EA0CD08B39FD8FBFD46",
+                "Exp": "png",
+                "Width": 1119,
+                "Height": 1639
+              },
+              "back": {
+                "Name": "miniback.jpg",
+                "ID": "67354A23C7EC3513D70B47AF69DEA388",
+                "SourceID": "09BF1742116D258699951D2CB4A3907446269045",
+                "Exp": "jpg",
+                "Width": 1110,
+                "Height": 1632
+              }
+            },
+            {
+              "id": "818c4fd5-f90f-4b44-86cd-9eae34072eba",
+              "count": 1,
+              "front": {
+                "Name": "Living Shadows 03 - Blowback-1.png",
+                "ID": "0499F45EDA0797B0D0B26C1DA40637E9",
+                "SourceID": "16A29DBCD79C2C68E4FFE287C516F64578638B01",
+                "Exp": "png",
+                "Width": 1119,
+                "Height": 1639
+              },
+              "back": {
+                "Name": "miniback.jpg",
+                "ID": "67354A23C7EC3513D70B47AF69DEA388",
+                "SourceID": "09BF1742116D258699951D2CB4A3907446269045",
+                "Exp": "jpg",
+                "Width": 1110,
+                "Height": 1632
+              }
+            },
+            {
+              "id": "732bd762-7aea-4595-9c00-ab9a5af11675",
+              "count": 1,
+              "front": {
+                "Name": "Living Shadows 04 - Go Bag-1.png",
+                "ID": "1D6899EE72144B71966138169E38BE7F",
+                "SourceID": "3EF8B72B33D74B55ACE45E867CB9411D7F86BAF5",
+                "Exp": "png",
+                "Width": 1119,
+                "Height": 1639
+              },
+              "back": {
+                "Name": "miniback.jpg",
+                "ID": "67354A23C7EC3513D70B47AF69DEA388",
+                "SourceID": "09BF1742116D258699951D2CB4A3907446269045",
+                "Exp": "jpg",
+                "Width": 1110,
+                "Height": 1632
+              }
+            },
+            {
+              "id": "ed8596a1-68e6-4014-ad89-80b61e15da69",
+              "count": 1,
+              "front": {
+                "Name": "Living Shadows 05 - Dead Drop-1.png",
+                "ID": "E7DF8CA21F431A1F135A60127F83DD19",
+                "SourceID": "CE537A883B220630C92BA6912DF31949D13A1D84",
+                "Exp": "png",
+                "Width": 1119,
+                "Height": 1639
+              },
+              "back": {
+                "Name": "miniback.jpg",
+                "ID": "67354A23C7EC3513D70B47AF69DEA388",
+                "SourceID": "09BF1742116D258699951D2CB4A3907446269045",
+                "Exp": "jpg",
+                "Width": 1110,
+                "Height": 1632
+              }
+            },
+            {
+              "id": "13a8241b-5e04-42e6-a887-e2ae639ac663",
+              "count": 1,
+              "front": {
+                "Name": "Living Shadows 06 - Going Loud-1.png",
+                "ID": "757BF0D77C677A6B201237C1A0100C53",
+                "SourceID": "28BCCCA1348D66E6C05A103C1730730182AE4C4F",
+                "Exp": "png",
+                "Width": 1119,
+                "Height": 1639
+              },
+              "back": {
+                "Name": "miniback.jpg",
+                "ID": "67354A23C7EC3513D70B47AF69DEA388",
+                "SourceID": "09BF1742116D258699951D2CB4A3907446269045",
+                "Exp": "jpg",
+                "Width": 1110,
+                "Height": 1632
+              }
+            },
+            {
+              "id": "4fc1decb-cc88-4821-bce1-549906bfedbf",
+              "count": 1,
+              "front": {
+                "Name": "Living Shadows 07 - Roll-Up-1.png",
+                "ID": "6D21FFE6B58BE26027F15DE7CA9E1B6D",
+                "SourceID": "5D0099E7E959E554C1550A189CE4F244926ED1D9",
+                "Exp": "png",
+                "Width": 1119,
+                "Height": 1639
+              },
+              "back": {
+                "Name": "miniback.jpg",
+                "ID": "67354A23C7EC3513D70B47AF69DEA388",
+                "SourceID": "09BF1742116D258699951D2CB4A3907446269045",
+                "Exp": "jpg",
+                "Width": 1110,
+                "Height": 1632
+              }
+            },
+            {
+              "id": "7abf8f16-c720-4d09-91e3-0aa1461039b6",
+              "count": 1,
+              "front": {
+                "Name": "Living Shadows 08 - Clandestine Operations-1.png",
+                "ID": "19D078337172A8E822831F8DB8931179",
+                "SourceID": "23A5DAA2BF6F38F46F8DB4C40C7CA5504BEFFF4A",
+                "Exp": "png",
+                "Width": 1119,
+                "Height": 1639
+              },
+              "back": {
+                "Name": "miniback.jpg",
+                "ID": "67354A23C7EC3513D70B47AF69DEA388",
+                "SourceID": "09BF1742116D258699951D2CB4A3907446269045",
+                "Exp": "jpg",
+                "Width": 1110,
+                "Height": 1632
+              }
+            },
+            {
+              "id": "21025397-4fd1-49cc-a49e-687f75758e1e",
+              "count": 1,
+              "front": {
+                "Name": "Living Shadows 09 - This Is Why We Work in Teams-1.png",
+                "ID": "350A63859E32FAD2FBEE3E1FA791F4B4",
+                "SourceID": "D572DA4076AB67C9A0BB29A79B87E98CBE3913BE",
+                "Exp": "png",
+                "Width": 1119,
+                "Height": 1639
+              },
+              "back": {
+                "Name": "miniback.jpg",
+                "ID": "67354A23C7EC3513D70B47AF69DEA388",
+                "SourceID": "09BF1742116D258699951D2CB4A3907446269045",
+                "Exp": "jpg",
+                "Width": 1110,
+                "Height": 1632
+              }
+            },
+            {
+              "id": "aa9d3a94-df8f-42ed-9ae2-b63bde754184",
+              "count": 1,
+              "front": {
+                "Name": "Living Shadows 10 - Misinformation-1.png",
+                "ID": "F984F028C1D0CD93DAE256D8B25FCF77",
+                "SourceID": "BFEADE64786072AD74800E0CEF6DE94FC990A4BF",
+                "Exp": "png",
+                "Width": 1119,
+                "Height": 1639
+              },
+              "back": {
+                "Name": "miniback.jpg",
+                "ID": "67354A23C7EC3513D70B47AF69DEA388",
+                "SourceID": "09BF1742116D258699951D2CB4A3907446269045",
+                "Exp": "jpg",
+                "Width": 1110,
+                "Height": 1632
+              }
+            }
+          ],
+          "code": "CA7C88A094DDABB0"
+        }
+      ]
+    },
+    {
+      "name": "Optional scenario reference cards for the Arkham Con swag version (see changelog)",
+      "parts": [
+        {
+          "name": "Scenario reference cards (unnumbered)",
+          "enabled": false,
+          "cards": [
+            {
+              "id": "8881b45b-fc4d-49ad-8c77-ba7ba4ca7029",
+              "count": 1,
+              "front": {
+                "Name": "AC26extra-01-Riddles and Rain-1.png",
+                "ID": "ACA5403E1A39C77067C769F8AB991B6D",
+                "SourceID": "90754465606AA1547234D66857EDF8AAB5B15D87",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "AC26extra-01-Riddles and Rain-2.png",
+                "ID": "659AF9303BA2B665C9F6D12EB1303BEB",
+                "SourceID": "ED50DD7782CE066243DB1E2513C6300D6BF83015",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "252be62b-a634-4f3a-9a52-9c752d6cd2bc",
+              "count": 1,
+              "front": {
+                "Name": "AC26extra-02-Dead Heat-1.png",
+                "ID": "2EA95E4E4E0C1B62BD33D217843029C2",
+                "SourceID": "069604866DA4BBCEA4C7D7EFB8837E13692FBA33",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "AC26extra-02-Dead Heat-2.png",
+                "ID": "25F7F1868D27C4FF33315242527D6EB8",
+                "SourceID": "F77258A73534116432E2D62C12FE8FB30A7A03C6",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "43701537-939e-4e4e-ac4b-0d4d12d7538d",
+              "count": 1,
+              "front": {
+                "Name": "AC26extra-03-Sanguine Shadows-1.png",
+                "ID": "F19F6FD0E56BC901B655600839B5B09F",
+                "SourceID": "31D8DB04DD83353E9EB96DF29DC48A070F9363AB",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "AC26extra-03-Sanguine Shadows-2.png",
+                "ID": "E55E7AA5B1C637C1B45849427846D37C",
+                "SourceID": "928ECA09AD6C48B8517146613B8E0B8034CCF730",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "85906d74-02b7-42c2-9588-1bc8eab38ac0",
+              "count": 1,
+              "front": {
+                "Name": "AC26extra-04-Dealings in the Dark-1.png",
+                "ID": "09231CF138655BCDCE8E0DF3B54E2393",
+                "SourceID": "6F495D7F78B58F376174984A08C37ED18E968A62",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "AC26extra-04-Dealings in the Dark-2.png",
+                "ID": "4FBF7CC42C351F1507958271C97640B9",
+                "SourceID": "31F987E507AA254516BF94EDE0BBDE611BCA9B92",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "43006b61-1ab6-49ea-829a-3536d93adfda",
+              "count": 1,
+              "front": {
+                "Name": "AC26extra-05-Dancing Mad-1.png",
+                "ID": "C13452157F3A54228646F0055980FE34",
+                "SourceID": "5FD74FBE1C087CB72BE5E8EA37B5BB4713223FF9",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "AC26extra-05-Dancing Mad-2.png",
+                "ID": "659AF9303BA2B665C9F6D12EB1303BEB",
+                "SourceID": "ED50DD7782CE066243DB1E2513C6300D6BF83015",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "dd1047ce-1c70-455d-ab07-73b668a4f790",
+              "count": 1,
+              "front": {
+                "Name": "AC26extra-06-On Thin Ice-1.png",
+                "ID": "31E72EE838CEFDC55883EF776215F296",
+                "SourceID": "5014E32A2B4AA82B255129A9735F12EF6047FDA4",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "AC26extra-06-On Thin Ice-2.png",
+                "ID": "DCEFEB0272BE321DC90FBB8FBCB3A5C6",
+                "SourceID": "84DF2BFF1A3EF97C60E4AF3D07B336261BF72589",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "239808f7-8432-4405-9490-ebef32a881f8",
+              "count": 1,
+              "front": {
+                "Name": "AC26extra-07-Dogs of War-1.png",
+                "ID": "B31B6FBF97576F86EC4E9F50F7CA8380",
+                "SourceID": "DB802ABBECD394FB2597EE7A1CE1FF9A8818D35B",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "AC26extra-07-Dogs of War-2.png",
+                "ID": "659AF9303BA2B665C9F6D12EB1303BEB",
+                "SourceID": "ED50DD7782CE066243DB1E2513C6300D6BF83015",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "3cf67c7a-e0bf-4937-aedf-950b4e81654a",
+              "count": 1,
+              "front": {
+                "Name": "AC26extra-08-Shades of Suffering-1.png",
+                "ID": "19AE3B09D86B8CFD7F0CAC92DDC69935",
+                "SourceID": "5293032E8FC98354E27B6745CF3755E085671DCA",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "AC26extra-08-Shades of Suffering-2.png",
+                "ID": "D3297FDECCCDE2183D3EB29A02543518",
+                "SourceID": "D571CA06B1C227E3BF07C4C6124011F9BDBE1BDD",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "195686de-a3b8-4001-9b92-74953ef5096c",
+              "count": 1,
+              "front": {
+                "Name": "AC26extra-09-Without a Trace-1.png",
+                "ID": "BC74B70640E2EBDDB713F81222B5623F",
+                "SourceID": "97880D7AF882BEFCDB6D72B0C0D08CF7A4CF93AA",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "AC26extra-09-Without a Trace-2.png",
+                "ID": "659AF9303BA2B665C9F6D12EB1303BEB",
+                "SourceID": "ED50DD7782CE066243DB1E2513C6300D6BF83015",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "9a8802f1-88e3-4387-80d7-d6b610a3d4d4",
+              "count": 1,
+              "front": {
+                "Name": "AC26extra-10-Congress of Keys-1.png",
+                "ID": "64C3BB03DCCD873F6A91DE481659F630",
+                "SourceID": "A750F628FC761D1AE77E4D9BE7C1F7A260C76E23",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "AC26extra-10-Congress of Keys-2.png",
+                "ID": "659AF9303BA2B665C9F6D12EB1303BEB",
+                "SourceID": "ED50DD7782CE066243DB1E2513C6300D6BF83015",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            }
+          ],
+          "code": "C380050185D1C1AF"
+        }
+      ]
+    }
+  ],
+  "created": "2026-11-29T04:00:00.212Z",
+  "updated": "2026-11-29T04:00:00.212Z",
+  "hash": "3f08b5fe53cab8e8394ab3956c74d6aabfbde002da51b0df05702a3d35ec092d"
+}

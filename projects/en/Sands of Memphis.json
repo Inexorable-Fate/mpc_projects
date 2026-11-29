@@ -5,9 +5,9 @@
     "746ACCACA9576F4E8AFEE94617D1E53CF18BEDA989DDAABF293360481805173C50D9E15ADAE995EE": "Sands of Memphis Mini Cards"
   },
   "name": "Sands of Memphis",
-  "description": "The Sands of Memphis Investigator Expansion contains 100 new player cards, including 6 custom investigators.",
+  "description": "The Sands of Memphis Investigator Expansion contains 100 player cards, including 6 custom investigators.",
   "artist": "Sviatoslav Gerasymchuk",
-  "info": "",
+  "info": "Nov 2026: Cards are currently undergoing rebalancing courtesy of The Restricted Collection; stay tuned for updates.",
   "website": "https://github.com/ArkhamDotCards/thesandsofmemphis",
   "cardsLink": "https://drive.google.com/drive/folders/1C9ifaM6injYYUQI4Rm0-uoe5-oSFuQM6?usp=drive_link",
   "scenarioCount": 0,
@@ -16,7 +16,7 @@
     "Myriad"
   ],
   "statuses": [
-    "Finished",
+    "Changes Pending",
     "Project Available"
   ],
   "tags": [

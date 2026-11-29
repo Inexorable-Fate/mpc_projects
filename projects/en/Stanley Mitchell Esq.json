@@ -1,0 +1,124 @@
+{
+  "version": 5,
+  "projectIds": {
+    "2ED0921F7DA5592D3F187DA266792FD97432014DD240C9E2EEE770C61EFAFF896F861752E202CB93": "Stanley Mitchell, Esq.",
+    "A383CAC60AD37AE583DB443E6783B96358BFAE09AD63DD8310418D31550D2D9E4B388F527CD0945C": "Stanley Mitchell, Esq. Minicard"
+  },
+  "name": "Stanley Mitchell, Esq.",
+  "description": "Guided by his motto, “the devil is in the details,” seeker Stanley Mitchell, Esq., uses his training as an attorney to help investigators manage the action costs of the mythos.",
+  "artist": "William Edouard Scott",
+  "info": null,
+  "website": "",
+  "cardsLink": "https://drive.google.com/drive/folders/1AqToNLawey9-LAgVD8BFGeFrmh84WMyJ?usp=drive_link",
+  "scenarioCount": 0,
+  "investigatorCount": 1,
+  "authors": [
+    "Head Librarian Chad"
+  ],
+  "statuses": [
+    "Finished",
+    "Project Available",
+    "High Res"
+  ],
+  "tags": [
+    "Investigator(s)"
+  ],
+  "options": [
+    {
+      "name": "",
+      "parts": [
+        {
+          "name": "Stanley Mitchell, Esq.",
+          "cards": [
+            {
+              "count": 1,
+              "front": {
+                "Name": "001-Stanley Mitchell Esq-1.png",
+                "ID": "A4CEEA4312863180A1DD92FEDC1CAD39",
+                "SourceID": "41CDC3349A25754A0373C9E8B9CFB4F93D482E9F",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "001-Stanley Mitchell Esq-2.png",
+                "ID": "DF6162FABE338AC21D88E0FCB1BB3453",
+                "SourceID": "C891B64545CD6AF874BB134EB1638DE14DC8DAA3",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "count": 3,
+              "front": {
+                "Name": "002-Amicus Curiae-x3-1.png",
+                "ID": "BA7C287DA447492C9C7570D524C5A870",
+                "SourceID": "FD60C5607F803AB9C6D00655BFD444DC0C546A99",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "002-Amicus Curiae-x3-2.png",
+                "ID": "22197981B631A691A69F61906DABD021",
+                "SourceID": "5303F8BB1C0D1707F4B60413A29A8DBC84EDAEE1",
+                "Exp": "png",
+                "Width": 822,
+                "Height": 1122
+              }
+            },
+            {
+              "count": 1,
+              "front": {
+                "Name": "003-Pro Bono Publico-1.png",
+                "ID": "6F44218F199F9E72024F9F7805F9D1DA",
+                "SourceID": "A4BE7F1A0EEF3F0C91462356FDECF08F4CCC23E9",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "003-Pro Bono Publico-2.png",
+                "ID": "22197981B631A691A69F61906DABD021",
+                "SourceID": "5303F8BB1C0D1707F4B60413A29A8DBC84EDAEE1",
+                "Exp": "png",
+                "Width": 822,
+                "Height": 1122
+              }
+            }
+          ],
+          "code": "C380050185D1C1AF"
+        },
+        {
+          "name": "Stanley Mitchell, Esq. minicard",
+          "cards": [
+            {
+              "count": 1,
+              "front": {
+                "Name": "mini-001-Stanley Mitchell Esq-1.png",
+                "ID": "A88118C1AD2E5D595A3155DF5509AA2D",
+                "SourceID": "5A816E1531A2C8927ED0385B139E54FF26EF977D",
+                "Exp": "png",
+                "Width": 1120,
+                "Height": 1644
+              },
+              "back": {
+                "Name": "mini-001-Stanley Mitchell Esq-2.png",
+                "ID": "9EDE532ADC05600AD38DF874B7AEE4BF",
+                "SourceID": "69C280A39BA0A6F215ACA9D5BD735259B3B80DDA",
+                "Exp": "png",
+                "Width": 1120,
+                "Height": 1644
+              }
+            }
+          ],
+          "code": "CA7C88A094DDABB0"
+        }
+      ]
+    }
+  ],
+  "created": "2026-11-29T00:11:28.754Z",
+  "updated": "2026-11-29T00:11:28.754Z",
+  "hash": "70aaa6e912b3ed854f17bc2e21a3197ee0bcb946354b70a2985f2372aecb98ed"
+}

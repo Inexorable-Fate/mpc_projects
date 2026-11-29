@@ -1,0 +1,883 @@
+{
+  "version": 5,
+  "projectIds": {
+    "D7C009729407574F97E427EA6D39031C87A213816A1D2781ECE9296380F21641184E8B8ADE50FAD0": "Masque of the Red Death 600ppi",
+    "C459C41A032DA2993D988BB2378E4455E16099F43EA21FF6C96764CF86ADE4DEBBF5942CDC605978": "Masque of the Red Death"
+  },
+  "name": "Masque of the Red Death",
+  "description": "Infiltrate a masquerade ball during a pandemic to discover the truth of the plague in this scenario based on the Edgar Allan Poe story.",
+  "artist": "Mike Franchina",
+  "info": "",
+  "website": "https://mysteriouschanting.wordpress.com/2026/10/01/the-masque-of-the-red-death/",
+  "cardsLink": "https://drive.google.com/drive/folders/1urx_WlVkizwaFn1MiLwPdtRKLGfNCsML?usp=drive_link",
+  "scenarioCount": 1,
+  "investigatorCount": 0,
+  "authors": [
+    "The Beard"
+  ],
+  "statuses": [
+    "Finished",
+    "Project Available",
+    "High Res"
+  ],
+  "tags": [
+    "Standalone"
+  ],
+  "options": [
+    {
+      "name": "",
+      "parts": [
+        {
+          "name": "Masque of the Red Death",
+          "enabled": true,
+          "cards": [
+            {
+              "id": "39313e5a-7a26-4031-8944-1282e39e1370",
+              "count": 1,
+              "front": {
+                "Name": "000-Guide 1-1.png",
+                "ID": "1B1509CE3428A2DEE36654E142569826",
+                "SourceID": "F6049C150F90AAF0DA4D9CFFD813CAE5C381A2BB",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "000-Guide 1-2.png",
+                "ID": "019200695FE78484492A611046F999AC",
+                "SourceID": "3DD56AD8089F57AEF4734EBE08302B8F4A09A5BC",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "d1d189b2-a619-4e86-abf0-8be93ac68b43",
+              "count": 1,
+              "front": {
+                "Name": "000-Guide 2-1.png",
+                "ID": "68616465127889808937AEE2E1CA9758",
+                "SourceID": "28D68DD7617816EC7C97F67D84D7DF157F201670",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "000-Guide 2-2.png",
+                "ID": "1D149671727F2F6FAF459DC1FEDE1A23",
+                "SourceID": "C9CA169051DF14DA9289846A4D7264631191DD64",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "f4c4c285-6283-4760-b350-98b3e6aa56cc",
+              "count": 1,
+              "front": {
+                "Name": "000-Guide 3-1.png",
+                "ID": "23A857E20A9EDE1FF4362D7FDBD78E26",
+                "SourceID": "4BA34DD855935D0F2199F1936DE1263BCECB93F9",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "000-Guide 3-2.png",
+                "ID": "9021060D460E75B3BE3EA50A7C08A8CA",
+                "SourceID": "D6B2111F9DDCF70631D52BB7EE227F11612C56CC",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "d5228951-088d-44fa-b67e-d94b2ae173d2",
+              "count": 1,
+              "front": {
+                "Name": "000-Guide 4-1.png",
+                "ID": "0E0E2E9C9D4865445FF4740608FAA742",
+                "SourceID": "353A176CD711CAD9C9289F800389F6D71B186572",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "000-Guide 4-2.png",
+                "ID": "25F3FCC6B838E65E07EAF28BCB88E272",
+                "SourceID": "760FC14B610E0C62BE8C24ADFD453631D4A52848",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "288da11a-4029-48bf-934b-a7de4351d6e5",
+              "count": 1,
+              "front": {
+                "Name": "000-Guide 5-1.png",
+                "ID": "05325F75433794B13D05D0E691BBE3E4",
+                "SourceID": "23E71A6B6BB111DE14040165834A75477726CBD0",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "000-Guide 5-2.png",
+                "ID": "807DA5CDB6103F95B1711FB5C8F6DA6F",
+                "SourceID": "2C9047709518F1B9E50DCFD21BF106CC36DFA169",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "66806060-e778-4cae-b8b6-6260910a55bd",
+              "count": 1,
+              "front": {
+                "Name": "001-The Masque of the Red Death-1.png",
+                "ID": "96565E26A58D99665D8B66517237428E",
+                "SourceID": "FF9E1B7673841773D606E0DD9B3B39CBA02F9F52",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "001-The Masque of the Red Death-2.png",
+                "ID": "60844B2AF817EDA17DC2800C6E8BB9E0",
+                "SourceID": "F877C778F60B1470C485A1469464A2440AF19D40",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "e0655948-eaf4-4972-9d46-54b76f9370af",
+              "count": 1,
+              "front": {
+                "Name": "002-Agenda 1a A Nest of Vipers-1.png",
+                "ID": "2C2216385695CFC9402F6EEEED517DBC",
+                "SourceID": "27A167C84E41C2EEBC382AE85542B34D5F443EB9",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "002-Agenda 1a A Nest of Vipers-2.png",
+                "ID": "94F9EFF8ADF597E4E190FEF44558FEC9",
+                "SourceID": "DC4137D4AC9470BD0C4217861268F759DEA7384B",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "7fa6e1d0-e254-48eb-b86b-ccc12dd46ff3",
+              "count": 1,
+              "front": {
+                "Name": "003-Agenda 2a Under the Skin-1.png",
+                "ID": "135C577B41085021D7214A6851F15E35",
+                "SourceID": "838771056D9B945797ADF9A5D5EC321F894EA028",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "003-Agenda 2a Under the Skin-2.png",
+                "ID": "99BC7544E15862EF28F25F6B76382C59",
+                "SourceID": "50A4D05717FA359A91D84CC31063537F8DCFB141",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "77198a8c-b9de-4782-9636-7f587c329a1f",
+              "count": 1,
+              "front": {
+                "Name": "004-Agenda 3a Disease Vectors-1.png",
+                "ID": "CA11B2DA6EF8D06E35A77A7CE5CD9FAD",
+                "SourceID": "775BCC785EA00C803666623A20E41834BFF0C8AB",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "004-Agenda 3a Disease Vectors-2.png",
+                "ID": "B909208305CFD12C79621ECE044F840F",
+                "SourceID": "B1A6AD59244F5ACD50C8F0A3032DF57EEF90C322",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "df3fad74-f464-4e24-bbd2-aceb8152f5ba",
+              "count": 1,
+              "front": {
+                "Name": "005-Act 1a The Seven Chambers-1.png",
+                "ID": "D95F1F9BFB978791D738E54275A6A5ED",
+                "SourceID": "AC21279C1DEC8CAC8B35B303AC6068330C39230F",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "005-Act 1a The Seven Chambers-2.png",
+                "ID": "CE33DDD18744E671B966EDAABAAC1143",
+                "SourceID": "ED1CC663621FE075AB740548B871516BADDFE402",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "c508819a-77dc-4947-b115-711232ed5c9e",
+              "count": 1,
+              "front": {
+                "Name": "006-Act 2a The Midnight Hour-1.png",
+                "ID": "33A4E6EF7668CFB82EB37A9C96368358",
+                "SourceID": "5FD992CAA4A8727A54B8C092B5DFB33E25C964E5",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "006-Act 2a The Midnight Hour-2.png",
+                "ID": "668DB7D7AE362738DC719145083DFA41",
+                "SourceID": "6F12AE976EE69D0ED789C9DB96E91260EED4EEAE",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "aae3f1f8-3f7b-4f31-b13c-5e65de33db40",
+              "count": 1,
+              "front": {
+                "Name": "007-Grand Ballroom-1.png",
+                "ID": "DBE7B02EB38F0949D181728FF5E2B02C",
+                "SourceID": "F9FCCE982EBCE511E48938EA36BF4A51007125AC",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "007-Grand Ballroom-2.png",
+                "ID": "710048A9E510B155BA9D0E2051B9D7D9",
+                "SourceID": "622E71E5587AD41B892C2F944C5853B36821AE4E",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "e63233ac-16b6-42cb-bb81-07c1347e5a7f",
+              "count": 1,
+              "front": {
+                "Name": "008-Blue Chamber-1.png",
+                "ID": "9C711976A02673CA0B316CA52C8B8934",
+                "SourceID": "3A3FE53B51698F5F0BA5CBDA19F31EB13DF17568",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "008-Blue Chamber-2.png",
+                "ID": "A80D1426F3981C29ED978D4C2AC29481",
+                "SourceID": "A69B145AFC8269617580CC58DA8594308EAC1EA1",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "6d4843f2-90e9-4eaa-991e-3de4e1199c03",
+              "count": 1,
+              "front": {
+                "Name": "009-Purple Chamber-1.png",
+                "ID": "96EF210CCF917FD3DEDB8B79271C0DC4",
+                "SourceID": "174D4AB17356E6A704B017813DACB229D43A4E6A",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "009-Purple Chamber-2.png",
+                "ID": "B56A8D01091B1F6C3749A6480E4E37F5",
+                "SourceID": "4B69F9BB222DDE40FAC370CB57E6BECDAFE61841",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "50d67372-2963-4c22-b579-7e8141f522ee",
+              "count": 1,
+              "front": {
+                "Name": "010-Green Chamber-1.png",
+                "ID": "78F51787D78FA8F39C55EA5E55246098",
+                "SourceID": "A9988ACE4349E925134FE190D4DE679F70676523",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "010-Green Chamber-2.png",
+                "ID": "2A011DA66F27758475F7FE3DDB36302E",
+                "SourceID": "56B9C833CE4775F14A5A945CE75BF9AC9705F974",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "349ea097-e0e5-4713-b418-e51b474d9f1c",
+              "count": 1,
+              "front": {
+                "Name": "011-Orange Chamber-1.png",
+                "ID": "7A12D334CC63E2575E98B8BC2AC91654",
+                "SourceID": "A7214DC6DD7BCE604DFE16A654D65D1C2131129D",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "011-Orange Chamber-2.png",
+                "ID": "4693B4E1B073C444A4EB5B8F5F4A50A3",
+                "SourceID": "353ADBA89F99DC76F4FDF4EEC3BA9B266D86B0CB",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "33d7cfa1-df26-4e38-9e04-f1419f2f281c",
+              "count": 1,
+              "front": {
+                "Name": "012-White Chamber-1.png",
+                "ID": "8FB5D64BFA8AE14C49A9B5E2F976A83E",
+                "SourceID": "029955CECEB9522A0ED24DE91DA5624D4198339E",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "012-White Chamber-2.png",
+                "ID": "287BD5951403C200F49286413D9B9F43",
+                "SourceID": "2A8B8126D42F99E36ADD47F277A117D08E220EF3",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "d06305cc-4c59-4ced-bfbc-ec7efdb5c2a9",
+              "count": 1,
+              "front": {
+                "Name": "013-Violet Chamber-1.png",
+                "ID": "10FAAF81D5B1181BA6CE1F0C90E1773D",
+                "SourceID": "933341AFD44D3652E9EA8D3E150CDA97DB3A7FDF",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "013-Violet Chamber-2.png",
+                "ID": "319860D072BAD7929D68F2798FC77D85",
+                "SourceID": "2BCD3C5A9344146828A0B10DF8A41DAEEB038B5C",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "bdf58e4d-28a1-4261-b6b7-f72496a9fd8c",
+              "count": 1,
+              "front": {
+                "Name": "014-Black Chamber-1.png",
+                "ID": "49A56602346A8C62BF544C447A1A33AA",
+                "SourceID": "E050929F218E662187850DD428D3CD73B16556D7",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "014-Black Chamber-2.png",
+                "ID": "BD456F6542A124430767E5682E08315D",
+                "SourceID": "105CF42FB1DE9796C5C58850E2C24515216DC025",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "89c10d38-5ab0-4b0a-8b4c-25d546ac682d",
+              "count": 1,
+              "front": {
+                "Name": "015-The Devils-1.png",
+                "ID": "8D0C641B497D158F19497F32EB59C975",
+                "SourceID": "0156C63131FF0668B5930DEBD4FAAC679A6D631B",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "015-The Devils-2.png",
+                "ID": "E056FE5354F2A713FC7E1F935266EDCC",
+                "SourceID": "006CEBEB9085A9D625811412BED7CF25E664DAAB",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "1277565b-bb34-456b-83c5-70100bdc3bfe",
+              "count": 1,
+              "front": {
+                "Name": "016-The Fox-1.png",
+                "ID": "51B8C0A6B68F469093338FD0CBF6CCB8",
+                "SourceID": "B6557B8AB22B59E947049A7EA4C48E2C4066C766",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "016-The Fox-2.png",
+                "ID": "E5EA5AC403557406AFA777F0DA2E88EA",
+                "SourceID": "A37F1939404B46DD30A341BFC51DCDA528AA30EB",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "4154c88e-4bec-476b-bdc1-e00c3582931b",
+              "count": 1,
+              "front": {
+                "Name": "017-The Moth-1.png",
+                "ID": "EB2480A743A3914F64FDCC8E214B505B",
+                "SourceID": "3C46DEF242481B34D8E576328D307EEAEB37E8DA",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "017-The Moth-2.png",
+                "ID": "141A8291A4728F31FF88F7E0E906A968",
+                "SourceID": "24BACE4882DD6682E908E36456C461EA2810EAEC",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "b46cb3de-c83c-48d0-b83c-7faba35ffb69",
+              "count": 1,
+              "front": {
+                "Name": "018-The Owl-1.png",
+                "ID": "B79C3D68CBE36A31DC6EAC9579F6F7C7",
+                "SourceID": "DB18C83E49BCBC4419791E1023466F5511EF2B0C",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "018-The Owl-2.png",
+                "ID": "6B2182105388443A2CB52956D8844005",
+                "SourceID": "FAF41627D897B5446EC87CD29784105CAC66519A",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "ebb52f03-2341-4723-a60a-2230a0c244f3",
+              "count": 1,
+              "front": {
+                "Name": "019-The Peacock-1.png",
+                "ID": "43355C5E7A4FCB674A2446CBFCE636D8",
+                "SourceID": "6E95E1DE00D101FD18B70085DABE3075E55B23D7",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "019-The Peacock-2.png",
+                "ID": "2E364A31DBBCCB06E623E7FC2A8493B6",
+                "SourceID": "F38FE8F9F1F1D1662B7144C0CD18396E3D061790",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "aef39b0f-3747-43b1-ab84-4eba8288da98",
+              "count": 1,
+              "front": {
+                "Name": "020-The Raven-1.png",
+                "ID": "776DB8BF1FF441FE44AA3C0FEAD4E1B9",
+                "SourceID": "C9FE2BF534D0E2F55FD0D75E90C01ADDF9D4EB80",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "020-The Raven-2.png",
+                "ID": "CB6802A76EC950E356EFD6222FAB1893",
+                "SourceID": "80CF7A3A3F359B67C990C9163ADBBD666EE13202",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "aeabeda9-cf2e-4f23-9e04-33f555026e62",
+              "count": 1,
+              "front": {
+                "Name": "021-The Vulture-1.png",
+                "ID": "1F0BC25BB403663B944FFE8BE878A8E3",
+                "SourceID": "82AEE2C264CBEBF8575FAF44B4A85FE51E01DD3D",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "021-The Vulture-2.png",
+                "ID": "8CEA82DAC525E4ACCDDB328DDE5C5B46",
+                "SourceID": "CCE24FF49814C55A52B7EB48C0C31F159AB0D58F",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "7874380e-9c7d-4127-9645-fd82a3f33aff",
+              "count": 1,
+              "front": {
+                "Name": "022-The Wasp-1.png",
+                "ID": "F324F45EC795A503DEEE3FDD0253DBD2",
+                "SourceID": "83AF2754735DE95A75A2FDD5AB5345635EA88342",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "022-The Wasp-2.png",
+                "ID": "8B2B60E457C6C6D23EA8F5DC77AC57FB",
+                "SourceID": "98D45ECA4C156DD3C213A8DF600A838AEC8F1050",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "6e0982e6-ffda-4dba-ba1e-ff369007bf73",
+              "count": 1,
+              "front": {
+                "Name": "023-Prospero Prince-1.png",
+                "ID": "FEB7F29F8FB8488FE95930E34E56EB0B",
+                "SourceID": "F6A2951B665105BD9761BF09A96185B2FBF63E7D",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "023-Prospero Prince-2.png",
+                "ID": "9422CBF936A9BC8AF0FE25EA42D00380",
+                "SourceID": "5FD5CDE364D9026476EBA96A3FCD4280C31664D0",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "17c49b72-d49a-4a65-82e8-76d14c0c455e",
+              "count": 1,
+              "front": {
+                "Name": "024-The Red Death-1.png",
+                "ID": "6D81F7302A0DCEB7F4564EA6C012F7A3",
+                "SourceID": "20A7C1FA2F8A1014AC4AB564EE55559E41ACE331",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "21276091-0093-490c-a815-67e6db5b3200",
+              "count": 3,
+              "front": {
+                "Name": "025-Infected Guest-x3-1.png",
+                "ID": "722A4037A7B7F99C9301729DDF504E27",
+                "SourceID": "D28D2AD61BA58E19671A63F3D384B985227DE091",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "f3c7d407-7e58-4ee1-9ddc-3cd21244f1f2",
+              "count": 3,
+              "front": {
+                "Name": "026-Maddened Reveler-x3-1.png",
+                "ID": "4B6F919DB9E655C6A2C61668BC1E0952",
+                "SourceID": "34206D641FBD22DB25E9B82484999FB10EDA10C1",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "290bf599-03be-42f0-bd19-c548ebe1ce60",
+              "count": 2,
+              "front": {
+                "Name": "027-Pestilence Carrier-x2-1.png",
+                "ID": "A4C976F511E27B737F13AFB3EC4BE0BE",
+                "SourceID": "E296592414785A6E6A2385AACB5DDE03F5BF6CA1",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "309c6a65-5c6a-4f5c-b056-28c96d191433",
+              "count": 2,
+              "front": {
+                "Name": "028-Red Spectre-x2-1.png",
+                "ID": "D603BD82DD4A202B7219B290E0082A86",
+                "SourceID": "9C1078A84BEC22508AA8D48DDAAC08826529C346",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "f6559889-7001-42a4-80ae-7afa4347736c",
+              "count": 3,
+              "front": {
+                "Name": "029-Debauchery-x3-1.png",
+                "ID": "CF2EEFE551AA80638D5068A5FF81A2EC",
+                "SourceID": "EF098D89FAD0FFEF690E9E8C0AFC53AD6BCCF09D",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "8ac82cce-d815-4ef0-8de7-d62809a9a8ab",
+              "count": 2,
+              "front": {
+                "Name": "030-Festering Horror-x2-1.png",
+                "ID": "AEE6B07E823A53D8F22627B3DA1791E1",
+                "SourceID": "6B568252717F17319588C38188DABA45511912E3",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "8174471f-5e81-42a7-b74e-8be3230089bb",
+              "count": 2,
+              "front": {
+                "Name": "031-Frenetic Dance-x2-1.png",
+                "ID": "3E83A7E9E9DAAC4F2BBF3676B4323CC3",
+                "SourceID": "D95F7E97DE73CAEA5F3CB12C8FDCC6B2221ACF7E",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "49f9312c-8b0d-4c40-90ed-c68d3f91d738",
+              "count": 3,
+              "front": {
+                "Name": "032-Morbid Visions-x3-1.png",
+                "ID": "AD1A8CF23F3510D04BB92C647D836165",
+                "SourceID": "9A40855DCAC0CA7AA517D5A5B56C14ACD79A0320",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "04d35c4b-12de-4874-bf17-3fdce4a6cdbd",
+              "count": 2,
+              "front": {
+                "Name": "033-Shadow of Death-x2-1.png",
+                "ID": "50C76765C2F0E77A2315569F0947A2B5",
+                "SourceID": "F0AAD6B9487507345A0CA594EBEC2D24EF9FDF07",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "4fb7ee98-a7cf-4d10-a2f6-076f38f59a37",
+              "count": 2,
+              "front": {
+                "Name": "034-Silent Scrutiny-x2-1.png",
+                "ID": "4FB74ED91D97C7D8FF688473F8329760",
+                "SourceID": "1C4208ECCD5BEBF8EC3678F64ED9B4616C79871E",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "e2e71824-818a-4a30-ba32-563cb5d28617",
+              "count": 3,
+              "front": {
+                "Name": "035-Sudden Symptoms-x3-1.png",
+                "ID": "F2E75125307DE99B1C11939AB251CDFC",
+                "SourceID": "7122B7510314520ABEA90672A16354D11EB445D4",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "8e8a458f-e07d-4ab1-a7c6-3d3d179ea7d5",
+              "count": 3,
+              "front": {
+                "Name": "036-Violent Crowd-x3-1.png",
+                "ID": "F99C6626F1F28C6676B3151DF51BD842",
+                "SourceID": "B5CCB91E286D4A1A70401DE428B616C679C84CFC",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "52a33edc-8ee4-4333-b31c-ca691c78a262",
+              "count": 1,
+              "front": {
+                "Name": "037-Plague Polyp-1.png",
+                "ID": "59E3E39837468241EDA8F08DA9E82BE2",
+                "SourceID": "606359143B8E44BB4BAE4E71EA44BDD48D42660D",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "037-Plague Polyp-2.png",
+                "ID": "22197981B631A691A69F61906DABD021",
+                "SourceID": "5303F8BB1C0D1707F4B60413A29A8DBC84EDAEE1",
+                "Exp": "png",
+                "Width": 822,
+                "Height": 1122
+              }
+            }
+          ],
+          "code": "C380050185D1C1AF"
+        }
+      ]
+    }
+  ],
+  "created": "2026-11-29T02:00:00.000Z",
+  "updated": "2026-11-29T02:00:00.000Z",
+  "hash": "eb935dc0b3a0604c5a12ffb5d801d3434dca3ed9653a052e72486de7a02ba746"
+}

@@ -1,0 +1,927 @@
+{
+  "version": 5,
+  "projectIds": {
+    "82F763C08A684D63BD6F969792831AFB616DF7E75BF31C033574A024F7E2704D57A0FC23C1321F1C": "Arkham Irregulars std",
+    "8D3BE0083FEDE57452567FD6654DEA601895D571DBC91D5428DD185FE03E05BB80BED22E7320B63B": "Arkham Irregulars minicards"
+  },
+  "name": "Arkham Irregulars",
+  "description": "A set of ten custom investigators, many designed around aspects of cards or classes that have not yet been significantly explored.",
+  "artist": "",
+  "info": null,
+  "website": "https://mysteriouschanting.wordpress.com/2024/08/09/arkham-irregulars/",
+  "cardsLink": "https://drive.google.com/drive/folders/11hrVCe9mQhr-tW1BMHLe8Wb9NDGvyYin?usp=drive_link",
+  "scenarioCount": 0,
+  "investigatorCount": 10,
+  "authors": [
+    "The Beard"
+  ],
+  "statuses": [
+    "Finished",
+    "Project Available"
+  ],
+  "tags": [
+    "Investigator(s)"
+  ],
+  "options": [
+    {
+      "name": "",
+      "parts": [
+        {
+          "name": "Arkham Irregulars",
+          "cards": [
+            {
+              "id": "18a3b802-afaf-4df8-8930-dab471b7ea49",
+              "count": 1,
+              "front": {
+                "Name": "001-rodrigo-álvarez-a.png",
+                "ID": "7AB1195BA14E049883C1F61A08B96D6B",
+                "SourceID": "E4D4E658A7B62E5FCDD62C701E02BE9F8DE2F7B2",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "001-rodrigo-álvarez-b.png",
+                "ID": "05AC211E1A9514DBB3429781621CCF91",
+                "SourceID": "498C1000119D9FC69C7B1B68EE2B4C585AB76040",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "d3f4b20e-ca8b-445e-8db1-38f97727bada",
+              "count": 1,
+              "front": {
+                "Name": "002-lucha-libre-a.png",
+                "ID": "F7B1770CEB2F44D274F399DE0039053C",
+                "SourceID": "2144B44C4D5F077B6AF3172A91E0229CD19C44D9",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "player.png",
+                "ID": "1307C284155458C94FCE0D94EBBEDC04",
+                "SourceID": "E8436169FE6E4D046D8D3FE25395A4C460B434AA",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "66792600-9c8d-4a78-97d2-5b55e1268231",
+              "count": 1,
+              "front": {
+                "Name": "003-el-chupacabra-a.png",
+                "ID": "AB1DE1A30F32344B664C17B87CD7D492",
+                "SourceID": "2B101AD5332BD8759ABF9DE87B4093DA4090278E",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "player.png",
+                "ID": "1307C284155458C94FCE0D94EBBEDC04",
+                "SourceID": "E8436169FE6E4D046D8D3FE25395A4C460B434AA",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "7d2625f9-cd9b-4600-b39a-a6e394daf949",
+              "count": 1,
+              "front": {
+                "Name": "004-cora-montague-a.png",
+                "ID": "1E54A1AB62336323EAB6CA4E869B5BA4",
+                "SourceID": "964BA7E27EB2B75EA2DC9B46CF988FC4AAE28103",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "004-cora-montague-b.png",
+                "ID": "E54ADD3988137347C3A272572229F1AE",
+                "SourceID": "48F6332FB8C725F9D36FF51DD4A2F9B7C8F5AB81",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "e1f51491-7d7f-45af-9e6c-264284aa8e1c",
+              "count": 1,
+              "front": {
+                "Name": "005-helical-fragment-a.png",
+                "ID": "555F4510A918FDE7F781C496F3BDED9E",
+                "SourceID": "70A6B3BB5B04B89F333BAA2E3426FDA47223C39B",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "player.png",
+                "ID": "1307C284155458C94FCE0D94EBBEDC04",
+                "SourceID": "E8436169FE6E4D046D8D3FE25395A4C460B434AA",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "f826cac3-2355-4c73-b161-3c789684236c",
+              "count": 1,
+              "front": {
+                "Name": "006-leaking-malevolence-a.png",
+                "ID": "082F45A12277921993EA586664608718",
+                "SourceID": "608D68B045205026D286C01CF000CD46FD186358",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "player.png",
+                "ID": "1307C284155458C94FCE0D94EBBEDC04",
+                "SourceID": "E8436169FE6E4D046D8D3FE25395A4C460B434AA",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "6b0d2a4e-4285-429e-a5b6-11cc2ddd4b29",
+              "count": 1,
+              "front": {
+                "Name": "007-virginia-perkins-a.png",
+                "ID": "E11542AEA62DA151B4EA210C2D4F5C8F",
+                "SourceID": "EA23F538F76CCB973BC4B2CA2CAA93C1FA73FAA8",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "007-virginia-perkins-b.png",
+                "ID": "5B6D4ACD7793D33F3CAD56E742DD06D0",
+                "SourceID": "7C181D8D0DE5A3D4A9A02BEF6946E65A8767B52E",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "59c7dcd0-548a-4ff0-b43d-96f6cdfbd184",
+              "count": 1,
+              "front": {
+                "Name": "008-cataloguing-(cross-reference)-a.png",
+                "ID": "3766308B28444424F30526417D3B04D2",
+                "SourceID": "C0F41D5B39971F76FFE7C2880D5341C5F5A1D2D3",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "player.png",
+                "ID": "1307C284155458C94FCE0D94EBBEDC04",
+                "SourceID": "E8436169FE6E4D046D8D3FE25395A4C460B434AA",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "03d8edcd-5aed-4bed-9e6f-efbcb40752bf",
+              "count": 1,
+              "front": {
+                "Name": "009-cataloguing-(detailed-record)-a.png",
+                "ID": "7982F03604C27130B384A491BB92AD78",
+                "SourceID": "885E5106DD34944D62EB3F94B8E3F27BACAC13E4",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "player.png",
+                "ID": "1307C284155458C94FCE0D94EBBEDC04",
+                "SourceID": "E8436169FE6E4D046D8D3FE25395A4C460B434AA",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "de28c902-2012-4bee-a645-0a46680c734d",
+              "count": 1,
+              "front": {
+                "Name": "010-cataloguing-(penciled-margins)-a.png",
+                "ID": "E90E6783C6580C3BA2E81C420F4807D2",
+                "SourceID": "5D13391F1DB389ADAA3B07B2647C058B3164BDBB",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "player.png",
+                "ID": "1307C284155458C94FCE0D94EBBEDC04",
+                "SourceID": "E8436169FE6E4D046D8D3FE25395A4C460B434AA",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "1f28f877-1dd7-416e-a81e-44fe636bc82c",
+              "count": 1,
+              "front": {
+                "Name": "011-cataloguing-(unfinished-section)-a.png",
+                "ID": "747359F8E663074FDDB531511175E424",
+                "SourceID": "C360A2CAFACDE9FD851365CC8A4B6C435DED21D4",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "player.png",
+                "ID": "1307C284155458C94FCE0D94EBBEDC04",
+                "SourceID": "E8436169FE6E4D046D8D3FE25395A4C460B434AA",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "f97bd167-8cbe-4a45-94a0-fab4f433a2f2",
+              "count": 1,
+              "front": {
+                "Name": "012-better-left-forgotten-a.png",
+                "ID": "C363700F65BA59845761C47A2E6B2365",
+                "SourceID": "AD2A3ECD8611134547CDFEA8DBA0A1FC198DD63B",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "player.png",
+                "ID": "1307C284155458C94FCE0D94EBBEDC04",
+                "SourceID": "E8436169FE6E4D046D8D3FE25395A4C460B434AA",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "9566379f-7728-47c7-ab37-7816b06a71a6",
+              "count": 1,
+              "front": {
+                "Name": "013-leroy-stanton-a.png",
+                "ID": "DA157CF252287ADFBC673284AFBD44FF",
+                "SourceID": "F6CB26621071CB73FCF8C28624AB8A5EB14663AB",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "013-leroy-stanton-b.png",
+                "ID": "64828C4E64FE9DBC18557D99AC0EA6C0",
+                "SourceID": "083DA89B8314788A1A3566EC68D4E8A430EA2387",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "54720d53-6aff-4e13-a8ff-b8e662b5b2fe",
+              "count": 1,
+              "front": {
+                "Name": "014-working-overtime-a.png",
+                "ID": "8E8EDAF980D41CE2E05357B0B3AB0497",
+                "SourceID": "CCAA74E82493AC2E7AB8DD8E23EF066AD5923F06",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "player.png",
+                "ID": "1307C284155458C94FCE0D94EBBEDC04",
+                "SourceID": "E8436169FE6E4D046D8D3FE25395A4C460B434AA",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "e5f953bd-e732-4977-89a6-afbb07ef595e",
+              "count": 1,
+              "front": {
+                "Name": "015-overworked-a.png",
+                "ID": "A77A31AFA0F0E3E1B1D9FDE778468359",
+                "SourceID": "CB26A8F8241D594233F34D280AB8C870637287CF",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "player.png",
+                "ID": "1307C284155458C94FCE0D94EBBEDC04",
+                "SourceID": "E8436169FE6E4D046D8D3FE25395A4C460B434AA",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "72909f4a-407b-4f29-afbd-35d4a6706834",
+              "count": 1,
+              "front": {
+                "Name": "016-perry-baxter-a.png",
+                "ID": "DA2B4D8F83AFE4AE8F53BDE4662C7119",
+                "SourceID": "BBBC88A9B70308DCABA0A1EE57837739D82DD71B",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "016-perry-baxter-b.png",
+                "ID": "51854A9CD5B2958093FA32223AEE9F92",
+                "SourceID": "47C8060A7EA49F74560562204124927B66E8C562",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "7da14377-845b-4314-90dc-b5b9c38a97ee",
+              "count": 1,
+              "front": {
+                "Name": "017-information-network-a.png",
+                "ID": "F2DD9C8A37C0A4FB55EBB1B239929A3C",
+                "SourceID": "8E818605F8C27E70E7615DC9DC3DBBEB56502F3E",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "player.png",
+                "ID": "1307C284155458C94FCE0D94EBBEDC04",
+                "SourceID": "E8436169FE6E4D046D8D3FE25395A4C460B434AA",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "8f92fd0a-9914-44bc-8dd7-568a3f4c884e",
+              "count": 1,
+              "front": {
+                "Name": "018-blackout-agent-a.png",
+                "ID": "B7A126D126FF100B840C0EDBC8D57B5D",
+                "SourceID": "F85B1B7E2D93CA59B6CDDE7BD57C74A875724273",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "player.png",
+                "ID": "1307C284155458C94FCE0D94EBBEDC04",
+                "SourceID": "E8436169FE6E4D046D8D3FE25395A4C460B434AA",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "3e3a259e-956c-465a-a783-fd5057b93655",
+              "count": 1,
+              "front": {
+                "Name": "019-camila-palacios-a.png",
+                "ID": "27ECFB4FAF7E86F9CEB1A7B4EA3E7E8A",
+                "SourceID": "ABE9F42992F1580D914A13A4BE18635B236B7664",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "019-camila-palacios-b.png",
+                "ID": "2DB082402B8C2B89501B57CFBCDE7B5B",
+                "SourceID": "C7F760ADDDD1FB3E9ADBA5A48FDD3BEEEA306D17",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "83eecb2d-eadb-46ea-97a4-31da75656d9c",
+              "count": 2,
+              "front": {
+                "Name": "020-hair-trigger-x2-a.png",
+                "ID": "1A7BD1B5059ACF4CD1E8FAC12814FBFF",
+                "SourceID": "3EC2A38A7BC1D04CAE3D32FD2D12C962636CD089",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "player.png",
+                "ID": "1307C284155458C94FCE0D94EBBEDC04",
+                "SourceID": "E8436169FE6E4D046D8D3FE25395A4C460B434AA",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "659aa165-fa4a-4eb7-8476-5f39d3f03308",
+              "count": 1,
+              "front": {
+                "Name": "021-edward-griffith-a.png",
+                "ID": "5583C971DA779D70581717AEA75784C3",
+                "SourceID": "3253E2831E830F42D3B11CEE6B9E02F641A633E0",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "player.png",
+                "ID": "1307C284155458C94FCE0D94EBBEDC04",
+                "SourceID": "E8436169FE6E4D046D8D3FE25395A4C460B434AA",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "2dead625-56e0-4c6c-95f4-a8cfe8dbfa1f",
+              "count": 1,
+              "front": {
+                "Name": "022-mildred-nash-a.png",
+                "ID": "9501657B1C9ACF1150048A563400502D",
+                "SourceID": "C66F1F86F3E2FA3B9A0F34A4C47F67376FEE5EFE",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "022-mildred-nash-b.png",
+                "ID": "D06914C490652D93F77278EF300F2905",
+                "SourceID": "4CFFF7C09FA27C8BCBB56E4BC2AFC902454094C4",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "72bc1b4d-8c38-4217-956f-55d6773119d2",
+              "count": 1,
+              "front": {
+                "Name": "023-magic-of-cinema-a.png",
+                "ID": "6D7B9BFE72E389E3D6593518846C9902",
+                "SourceID": "2D7EBB8DA0383E9FBC977F96EE640C0E37D0EAB4",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "player.png",
+                "ID": "1307C284155458C94FCE0D94EBBEDC04",
+                "SourceID": "E8436169FE6E4D046D8D3FE25395A4C460B434AA",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "5d7dc1f7-9f84-4ed5-bd06-b08931626ab1",
+              "count": 1,
+              "front": {
+                "Name": "024-film-editing-a.png",
+                "ID": "A1EBDF1964A46818C3242BF23534C540",
+                "SourceID": "7765B21C81B9C700C6B957035A98E9367C41FE68",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "player.png",
+                "ID": "1307C284155458C94FCE0D94EBBEDC04",
+                "SourceID": "E8436169FE6E4D046D8D3FE25395A4C460B434AA",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "f7799237-f04d-44b1-a031-bcfe3cfa4d63",
+              "count": 1,
+              "front": {
+                "Name": "025-perilous-scenes-a.png",
+                "ID": "2F9C8B09FBA44F75F65AD94737C91095",
+                "SourceID": "5B9C22B8A1D913DCFB51A9506E385DE0A004DD30",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "player.png",
+                "ID": "1307C284155458C94FCE0D94EBBEDC04",
+                "SourceID": "E8436169FE6E4D046D8D3FE25395A4C460B434AA",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "bbb60c06-8072-4cd8-9fe8-3e33f0b55982",
+              "count": 1,
+              "front": {
+                "Name": "026-yosef-chaim-mandelstam-a.png",
+                "ID": "FCF42828C0F4DCD82C980DBB2CAE1F0D",
+                "SourceID": "3CD75E8F89B00216EDD0DAFBABCA80ECF9AAECD8",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "026-yosef-chaim-mandelstam-b.png",
+                "ID": "8C2A9B0D2095383D665990F123DAEDDE",
+                "SourceID": "A37A57DD623C3830D972365DF2E4F0EC3A2E3A88",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "bf262912-fe06-4cb1-a867-0f4294a0765e",
+              "count": 1,
+              "front": {
+                "Name": "027-pardes-rimonim-a.png",
+                "ID": "F636E09034C0CC79A48ED1050FE47089",
+                "SourceID": "E0E50E9D727BBBC1F60A6CE60688B06D5992527E",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "player.png",
+                "ID": "1307C284155458C94FCE0D94EBBEDC04",
+                "SourceID": "E8436169FE6E4D046D8D3FE25395A4C460B434AA",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "bf6e97de-86e4-407b-8739-f12fc2d76218",
+              "count": 1,
+              "front": {
+                "Name": "028-unravelling-veils-a.png",
+                "ID": "1734B6381F2C30AA99531F6E67647811",
+                "SourceID": "767168A135E289E8FD8FB47A9791A39B2C48F7C0",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "player.png",
+                "ID": "1307C284155458C94FCE0D94EBBEDC04",
+                "SourceID": "E8436169FE6E4D046D8D3FE25395A4C460B434AA",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "2a151990-4b22-4b7c-a497-3f4e5585dc44",
+              "count": 1,
+              "front": {
+                "Name": "029-rosamund-fenner-a.png",
+                "ID": "E9FA0DA514F85523C2055DD713BF8953",
+                "SourceID": "6B5AB249AA51B469DE7BE5FF04E50FAF78412C26",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "029-rosamund-fenner-b.png",
+                "ID": "501D280DE0233E432D96A0676717DB3B",
+                "SourceID": "83C7759AE5C919AE3A42ABA8F20931E83D35BB83",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "77594e82-d8ed-4b12-82f3-1e9b4cbc5fb4",
+              "count": 1,
+              "front": {
+                "Name": "030-refurbishing-a.png",
+                "ID": "A574F4EF068C1653CB166F8D3720D104",
+                "SourceID": "B00050E9F3BBA95FB27FE8FCE0367C0426665216",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "player.png",
+                "ID": "1307C284155458C94FCE0D94EBBEDC04",
+                "SourceID": "E8436169FE6E4D046D8D3FE25395A4C460B434AA",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "8128e211-9927-4e3f-a92d-ae48b6889329",
+              "count": 1,
+              "front": {
+                "Name": "031-gone-to-pieces-a.png",
+                "ID": "7CC1A9DD4CD5C08E6402A3FCBBB4320A",
+                "SourceID": "C3CB8D0ED114455019EAFD00E4634BFE22D3BA47",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "player.png",
+                "ID": "1307C284155458C94FCE0D94EBBEDC04",
+                "SourceID": "E8436169FE6E4D046D8D3FE25395A4C460B434AA",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "96ab47e6-4a63-45a7-bb07-d01ed87cdb29",
+              "count": 1,
+              "front": {
+                "Name": "032-bruce-martin-a.png",
+                "ID": "EEDEF921D2D25F3D864C9A8A5E2AE495",
+                "SourceID": "428B368B18F33314347C1537BCBCD8CD456E158B",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "032-bruce-martin-b.png",
+                "ID": "3BC11BDE767AF8F94E8E91585C459D06",
+                "SourceID": "262D139FD648C210BECACD86EDABDA01F0980AC5",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "c44999d1-af73-484b-8b61-5990e521d6a4",
+              "count": 1,
+              "front": {
+                "Name": "033-lay-of-the-land-a.png",
+                "ID": "F3AFDB1762CD1BC8ADA058B827701168",
+                "SourceID": "48AD6D0B2EB7A46C43817DD5CF189FACD5EF7CCD",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "player.png",
+                "ID": "1307C284155458C94FCE0D94EBBEDC04",
+                "SourceID": "E8436169FE6E4D046D8D3FE25395A4C460B434AA",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            },
+            {
+              "id": "514f8ca1-57a6-4f53-aaa7-7f40dd58814a",
+              "count": 1,
+              "front": {
+                "Name": "034-advancing-wilderness-a.png",
+                "ID": "E2E626E36F8C9A334CCDAE6A68AD4E49",
+                "SourceID": "9C00D0B61C5A47B189A7A7063BA0387D96464096",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              },
+              "back": {
+                "Name": "player.png",
+                "ID": "1307C284155458C94FCE0D94EBBEDC04",
+                "SourceID": "E8436169FE6E4D046D8D3FE25395A4C460B434AA",
+                "Exp": "png",
+                "Width": 1642,
+                "Height": 2221
+              }
+            }
+          ],
+          "code": "C380050185D1C1AF"
+        },
+        {
+          "name": "Arkham Irregulars Minicards",
+          "cards": [
+            {
+              "id": "f7442ccf-39b9-44da-9285-4a4e04175d9c",
+              "count": 1,
+              "front": {
+                "Name": "mini-001-rodrigo-álvarez-a.png",
+                "ID": "63473F77F815B1598899100963F3F0D9",
+                "SourceID": "3AE8A126913F05220F065FEAEC979311ACD91B02",
+                "Exp": "png",
+                "Width": 1143,
+                "Height": 1646
+              },
+              "back": {
+                "Name": "mini-001-rodrigo-álvarez-b.png",
+                "ID": "8DB3F05ACCA6E1AE1A46EE158052FE58",
+                "SourceID": "62601318C12987ACD3D7FB6DFCC20AEBE9ABD450",
+                "Exp": "png",
+                "Width": 1143,
+                "Height": 1646
+              }
+            },
+            {
+              "id": "f47694dd-419a-4ffb-8a69-f33808db0f9c",
+              "count": 1,
+              "front": {
+                "Name": "mini-004-cora-montague-a.png",
+                "ID": "4666B697B7B3446AF86ABF4D37A53BDF",
+                "SourceID": "C8391F1D55DE649EEDADF918227E193C3DFE4326",
+                "Exp": "png",
+                "Width": 1143,
+                "Height": 1646
+              },
+              "back": {
+                "Name": "mini-004-cora-montague-b.png",
+                "ID": "2AEEB68E3C0478426A1B859B4B1E7CF0",
+                "SourceID": "226DD5B898E2152D9BBDA0ECBDDAC9A0DED7584D",
+                "Exp": "png",
+                "Width": 1143,
+                "Height": 1646
+              }
+            },
+            {
+              "id": "8f6cdb24-5c30-49a5-9f47-cab19826b4bb",
+              "count": 1,
+              "front": {
+                "Name": "mini-007-virginia-perkins-a.png",
+                "ID": "1D2087C02485E62B6C2BBED556F53836",
+                "SourceID": "33A49855A1C1809B498254AA921AC0F398ADD209",
+                "Exp": "png",
+                "Width": 1143,
+                "Height": 1646
+              },
+              "back": {
+                "Name": "mini-007-virginia-perkins-b.png",
+                "ID": "3375DCB22B4654B8FB977AE32C4699EC",
+                "SourceID": "B890920ACFEF3E1793985D2B5E45842B4C27D4A1",
+                "Exp": "png",
+                "Width": 1143,
+                "Height": 1646
+              }
+            },
+            {
+              "id": "689a6294-1ccb-4e42-9dca-a542c63dd3af",
+              "count": 1,
+              "front": {
+                "Name": "mini-013-leroy-stanton-a.png",
+                "ID": "9F2717B16531DE875F0EB07FD64C958D",
+                "SourceID": "F42603BF50F62195941B8A31D8A1454CB3B39A90",
+                "Exp": "png",
+                "Width": 1143,
+                "Height": 1646
+              },
+              "back": {
+                "Name": "mini-013-leroy-stanton-b.png",
+                "ID": "A93AB7B4273AB06C14D7682AC355EAF3",
+                "SourceID": "44E03712FF219724764205D3C45AB6CA5CDDB767",
+                "Exp": "png",
+                "Width": 1143,
+                "Height": 1646
+              }
+            },
+            {
+              "id": "feb99480-0eed-4ac1-9f80-6779032fd9d7",
+              "count": 1,
+              "front": {
+                "Name": "mini-016-perry-baxter-a.png",
+                "ID": "1E64B3BAABEE875B082CA8B5A6BF6567",
+                "SourceID": "BBC888FA18BF5FE731D725F25F3667B701038CE7",
+                "Exp": "png",
+                "Width": 1143,
+                "Height": 1646
+              },
+              "back": {
+                "Name": "mini-016-perry-baxter-b.png",
+                "ID": "24C9B6C41F80A023085D0F22CBEFF9CD",
+                "SourceID": "2FA9A93C579515911E6C039E3ACFD53AFFF9AC38",
+                "Exp": "png",
+                "Width": 1143,
+                "Height": 1646
+              }
+            },
+            {
+              "id": "94ebba23-3a84-4a2a-a537-6516adc5cbd4",
+              "count": 1,
+              "front": {
+                "Name": "mini-019-camila-palacios-a.png",
+                "ID": "4A5A276101DCB36466774A127D25BB21",
+                "SourceID": "723BBAF8C5A173816DE5813D761F300DC9A345ED",
+                "Exp": "png",
+                "Width": 1143,
+                "Height": 1646
+              },
+              "back": {
+                "Name": "mini-019-camila-palacios-b.png",
+                "ID": "6CD9B99B432B6D87222261004AD38C42",
+                "SourceID": "C722B327A44508427D70051300AE4CA07B73886A",
+                "Exp": "png",
+                "Width": 1143,
+                "Height": 1646
+              }
+            },
+            {
+              "id": "dec525a5-24bc-4d36-9495-70e328359b68",
+              "count": 1,
+              "front": {
+                "Name": "mini-022-mildred-nash-a.png",
+                "ID": "7DB2F400D2A99C1EAD2EAAD8CF6FAA83",
+                "SourceID": "B4B950CDEC5994DEF36BA5DCF3A0DCCADE87EFD9",
+                "Exp": "png",
+                "Width": 1143,
+                "Height": 1646
+              },
+              "back": {
+                "Name": "mini-022-mildred-nash-b.png",
+                "ID": "68EDED26065D680054D15FDE8E97D72B",
+                "SourceID": "801CB5CBAFFC0BF37047B517746E2F450BD8AD09",
+                "Exp": "png",
+                "Width": 1143,
+                "Height": 1646
+              }
+            },
+            {
+              "id": "660ead21-f181-4b4b-a6f6-7f721c42743e",
+              "count": 1,
+              "front": {
+                "Name": "mini-026-yosef-chaim-mandelstam-a.png",
+                "ID": "2ED82CD1D1C1EDA631E35FE2D442E9EB",
+                "SourceID": "A358E559062B06EBAAC7AC43DBDCC46AC49EE7B2",
+                "Exp": "png",
+                "Width": 1143,
+                "Height": 1646
+              },
+              "back": {
+                "Name": "mini-026-yosef-chaim-mandelstam-b.png",
+                "ID": "E1348BD26828F0F19CC368D838F2FA34",
+                "SourceID": "8338A94F41F8E025CFC8A5170897DE5217B4367C",
+                "Exp": "png",
+                "Width": 1143,
+                "Height": 1646
+              }
+            },
+            {
+              "id": "95347e8f-6084-422f-a7db-b309c75c6ddc",
+              "count": 1,
+              "front": {
+                "Name": "mini-029-rosamund-fenner-a.png",
+                "ID": "7339BF09432E4EC5E4870D0CA8846FC0",
+                "SourceID": "1B05B950A86981D877E37639CED9371351A7EBFA",
+                "Exp": "png",
+                "Width": 1143,
+                "Height": 1646
+              },
+              "back": {
+                "Name": "mini-029-rosamund-fenner-b.png",
+                "ID": "700B19883D6173378F89158C7D109EF7",
+                "SourceID": "ACDF26298993B13B4649C98E4A110A8C75341DC7",
+                "Exp": "png",
+                "Width": 1143,
+                "Height": 1646
+              }
+            },
+            {
+              "id": "9d7838f2-4b41-4c99-8f0f-41dd5f01fbbf",
+              "count": 1,
+              "front": {
+                "Name": "mini-032-bruce-martin-a.png",
+                "ID": "B03C755F7398D7F639E2F95C89EE2E7E",
+                "SourceID": "B5BD12893B53979A434FCE39CFE96C75217D3BAB",
+                "Exp": "png",
+                "Width": 1143,
+                "Height": 1646
+              },
+              "back": {
+                "Name": "mini-032-bruce-martin-b.png",
+                "ID": "6219FD6241A9E12BE62B926F6BA4DBD0",
+                "SourceID": "B904A379D9C0B13307B78431CCB6FD379001128F",
+                "Exp": "png",
+                "Width": 1143,
+                "Height": 1646
+              }
+            }
+          ],
+          "code": "CA7C88A094DDABB0"
+        }
+      ]
+    }
+  ],
+  "created": "2026-11-26T00:45:26.696Z",
+  "updated": "2026-10-04T15:18:15.668Z",
+  "hash": "0e7e259e888bf883c6ff6f0641959922548e5f7870bcae2b25e90678b7efaa1c"
+}
