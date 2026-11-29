@@ -1,0 +1,3 @@
+**2027-11-27:**
+  - If you received the version of the scenario distributed in the swag bags at Arkham Con ’26 (or received one as a prize at a later con), all the scenario setup instructions are on the accompanying reference sheet. These scenarios reference cards are for people who would prefer to have this setup instructions on cards. 
+  - Note that, by design, they do not have collection numbers or encounter set numbers because these would not be compatible with the encounter set numbers on the cards you already own. If you feel full encounter set numbering is essential, you should reprint the full set of 31 standard-sized cards instead of printing this set of ten.
