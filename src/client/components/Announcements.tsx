@@ -1,7 +1,7 @@
 import { Dispatch, SetStateAction } from 'react'
 import Alert from 'react-bootstrap/Alert'
 import Container from 'react-bootstrap/esm/Container'
-import { ChangelogIcon, InfoIcon } from './Icons'
+import { ChangelogIcon, InfoIcon, HighresIcon } from './Icons'
 
 interface AlertProps {
   displayAnnouncements: boolean,
@@ -18,15 +18,15 @@ export const Announcements = ({ displayAnnouncements, showAnnouncements, setShow
           <div className={'alert-content'}>
             <div className={'alert-item'}>
               <h3>Recently added: </h3>
-              <p>Curse of the Concealed Rougarou • Chapter 1 Core Encounters • Ultimatiums, Boons & Refractions from FAQ 2.5 • Taboo 2.5</p>
+              <p>The Turning Gear (from Arkham Con ’26) • The Scarlet Keys Un-[REDACTED] • Masque of the Red Death • Arkham Irregulars</p>
             </div>
             <div className={'alert-item'}>
               <h3>Newly updated: </h3>
-              <p>Now that we have printable chapter 1 core encounters, we’ve added the necessary sets to any campaigns that require them, so people without the original core can still play those scenarios! A few campaigns require non-core chapter 1 sets however, so make sure if there’s an info icon <InfoIcon /> to check it to see any other requirements.</p>
+              <p>High res (600ppi) cards with non-mirrored template bleed are finally here! Huge thanks to Tokeeto of Shoggoth and Christopher of Strange Eons for implementing the new templates. Change your sort to “Last Updated” and look for the <HighresIcon/> <strong>High Res</strong> tag to see which projects have been reissued. More coming soon!</p>
             </div>
             <div className={'alert-item'}>
               <h3>Tip: </h3>
-              <p>Want to get involved? Proofreaders, folks willing to do QA, React coders, people with Strange Eons and/or Regex experience, and general nitpickers are all welcome! Hit us up on the <a href='https://discord.com/channels/225349059689447425/1192620482168635523'>Mythos Busters Discord</a> or in the <a href='https://github.com/Inexorable-Fate/mpc_projects/issues'>issue queue</a>.</p>
+              <p>Want to get involved? Proofreaders, folks willing to do QA, React coders, people with Strange Eons, Shoggoth, and/or Regex experience, and general nitpickers are all welcome! Hit us up in the <a href='https://discord.com/channels/1541795571856183367/1542175293916192890'>Library of Celaeno</a>, on the <a href='https://discord.com/channels/225349059689447425/1192620482168635523'>Mythos Busters Discord</a>, or in the <a href='https://github.com/Inexorable-Fate/mpc_projects/issues'>issue queue</a>.</p>
             </div>
             <div className={'alert-item'}>
               <h3>Project errata: </h3>

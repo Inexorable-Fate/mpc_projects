@@ -16,790 +16,797 @@
   ],
   "statuses": [
     "Finished",
-    "Project Available"
+    "Project Available",
+    "High Res"
   ],
   "tags": [
     "Standalone"
   ],
   "options": [
     {
-      "name": "The Fall of the House of Usher",
+      "name": "",
       "parts": [
         {
-          "name": "The Fall of the House of Usher scenario",
+          "name": "Fall of the House of Usher",
           "cards": [
             {
+              "id": "0da8e2d5-d1f5-42f5-8e62-084402a92fd0",
               "count": 1,
               "front": {
-                "Name": "001 - Guide 1-1.png",
-                "ID": "465990C28104C7BA277AD1DEE266F4C6",
-                "SourceID": "231D217F207323B567F01B8C9DA9DAB902F34EBC",
+                "Name": "000-Rules-Page 0-1.png",
+                "ID": "B6232B68D6BF77D2C64B1351D7D4CBC4",
+                "SourceID": "9CA3C4BBA6FA22D29E494409092044BA00F4593E",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "001 - Guide 1-2.png",
-                "ID": "DAB32151D066C75673D7B0154B80CDD4",
-                "SourceID": "F1C7EF2093C719BADC886EF2629563D83FE84AAC",
+                "Name": "000-Rules-Page 0-2.png",
+                "ID": "4F962C5563472908CC910035DF581339",
+                "SourceID": "661870D4EE8FDE7D8850D74C40106E5301BF7B60",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
-              "id": "a4f50c16-64e8-44b3-bb67-58bf0b86ec54",
+              "id": "0c6a8246-4bd9-474a-8d56-f7d38d0aa171",
               "count": 1,
               "front": {
-                "Name": "002 - Guide 2-1.png",
-                "ID": "F00590C00C47B978E74BDC01CF915590",
-                "SourceID": "D70ADA791973360BBA0F4F7E8C1260537DF68FDC",
+                "Name": "000-Rules-Page 2-1.png",
+                "ID": "E283DF69B8DC450B6C9E9FB2A6346976",
+                "SourceID": "249B56CF0897F0D263659712F04E5FD038DFBB89",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "002 - Guide 2-2.png",
-                "ID": "2991BBDD1E765C5DC6DFB8DA7D720A82",
-                "SourceID": "858A6A8BDC9BD1885B3FF10BB01928D78249D2BB",
+                "Name": "000-Rules-Page 2-2.png",
+                "ID": "FB943982512761890E13806C753C9FCC",
+                "SourceID": "7DA5D044059C044B56FAAF37FB8FB3687B3E11E5",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
+              "id": "f504738f-6144-4521-aa0d-128521295b25",
               "count": 1,
               "front": {
-                "Name": "003 - Guide 3-1.png",
-                "ID": "51AC5BB739176E675AF0D754AFD70260",
-                "SourceID": "F3B71EB008D9385238F7B8EC250A4D3EBCCE7625",
+                "Name": "000-Rules-Page 4-1.png",
+                "ID": "1E5C500AD29C18CA2C744B2293379F9C",
+                "SourceID": "4EEA2EE5215C4AFD4BB87031621A3124FD8FF879",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "003 - Guide 3-2.png",
-                "ID": "D8D90EAE98F497A42739D4D6A84D94FA",
-                "SourceID": "8CFD1A9FBA9080934E1ED6DF43C471514AF37E71",
+                "Name": "000-Rules-Page 4-2.png",
+                "ID": "BD62FB658F86F937EEB04D78B7BF0725",
+                "SourceID": "782CB4448C1A73FB44E9DD7C4BA0655B319D1CD6",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
+              "id": "4393e1f4-742c-45e9-a8cc-70b71a4a39c5",
               "count": 1,
               "front": {
-                "Name": "004 - Guide 4-1.png",
-                "ID": "039DB3FBF9F91B97428B6FB7949FEF38",
-                "SourceID": "CF1BC4D38F0C1CEB5250EA10D1AE4D31D4F82708",
+                "Name": "000-Rules-Page 6-1.png",
+                "ID": "5046285E78728E8DF765F996EE47A2EB",
+                "SourceID": "1A4BD48B42D820AC5E24C7E1972217C663FA72C2",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "004 - Guide 4-2.png",
-                "ID": "9E22AC480711D2FF4B1B325DF0C6DA62",
-                "SourceID": "16BDAB009D9B458053415B439136F7D9116C9485",
+                "Name": "000-Rules-Page 6-2.png",
+                "ID": "428D7A3B19DAE37C7B595F13139738DD",
+                "SourceID": "27306169AEBD6CF6951D73D73B1E302BC2D0825B",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
+              "id": "d107fb1a-9419-4856-a69d-c8c709d2aa94",
               "count": 1,
               "front": {
-                "Name": "005 - Guide 5-1.png",
-                "ID": "C463558D4DB270233E722E2C5D48B657",
-                "SourceID": "7724C94CB96DF70AF21EE85BCBAC3F869C41D21D",
+                "Name": "000-Rules-Page 8-1.png",
+                "ID": "8EC11DCBC7FD327AF336ECBD6816B7F2",
+                "SourceID": "F1368C0CF4497E8AA0FA5FADFB60BCB1FA450B26",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "005 - Guide 5-2.png",
-                "ID": "9AF8DEB8F45D5CE1E3697962474F9962",
-                "SourceID": "076202464635A93992E969CC9CD16DEC51726704",
+                "Name": "000-Rules-Page 8-2.png",
+                "ID": "9758336F508779A5F03AE6DBB434826A",
+                "SourceID": "39383C149005BA1EC9666DCD06B7BEEBC95CC7AD",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
+              "id": "d0bc09b2-7064-4f0f-a041-d4c5a21d48c2",
               "count": 1,
               "front": {
-                "Name": "006 - Token Effects-1.png",
-                "ID": "FC82A74D556AAB0C0BDCF8696E8244CC",
-                "SourceID": "594C48BE7D358A08842C8F7B6FC2D7711DC58685",
+                "Name": "001-The Fall of the House of Usher-1.png",
+                "ID": "19E631901AFEED785D237E28DD5EC74E",
+                "SourceID": "263F29244C63E61662B3A4A0E0D43D23C3A663ED",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "006 - Token Effects-2.png",
-                "ID": "7408CC0FDA88D1DC5ECE5492FBC2F3F6",
-                "SourceID": "53ECFF0B95D697BFAA3BBEA07268A712FA701D65",
+                "Name": "001-The Fall of the House of Usher-2.png",
+                "ID": "31C9F106602CF27E24E49066299ADCAB",
+                "SourceID": "992A6570E46A30AC192F36E5FDE8F1A28F016C94",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
+              "id": "a15a387d-ccae-4038-b3b1-d7f465154304",
               "count": 1,
               "front": {
-                "Name": "007 - Agenda 1-1.png",
-                "ID": "6372CD381DAD7248EDE79AFF2D6A47C6",
-                "SourceID": "249ECC734216A714B5B1808A66C23C4ADC55C89E",
+                "Name": "002-Agenda 1a Hall of Antiquity-1.png",
+                "ID": "D73187BC4DD4E028000F5D3A9E185D99",
+                "SourceID": "D772AE954426E330730FBB8293A2C259AAF8ECF7",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "007 - Agenda 1-2.png",
-                "ID": "0DF3D0C73D2430D3DBD2E96C50F1799D",
-                "SourceID": "00EC6D3969E974F71E7DB16FBBE1E474EE52C2E0",
+                "Name": "002-Agenda 1a Hall of Antiquity-2.png",
+                "ID": "C830B83A74E0351F0396052E955A0BA0",
+                "SourceID": "9859637BA8F73BDAA7127AB1B55BBF2F13560001",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
+              "id": "905726a7-8c33-4be7-aa91-2a6f5d87a36c",
               "count": 1,
               "front": {
-                "Name": "008 - Agenda 2-1.png",
-                "ID": "89730FDC826A857080744269098A0E47",
-                "SourceID": "B965D4705789B807149A8DE8430AE5056D5ACD5A",
+                "Name": "003-Agenda 2a Rushing Asunder-1.png",
+                "ID": "71D8DEC77466DAA516704C54D4DB4551",
+                "SourceID": "A810A067DED4F5F4573BC391BBFF9C021B636B36",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "008 - Agenda 2-2.png",
-                "ID": "D95EFA291C201A45CA4AE59878A505EB",
-                "SourceID": "95D3CBF58A89D89EDB60E5A95EF5B553FB9BD80C",
+                "Name": "003-Agenda 2a Rushing Asunder-2.png",
+                "ID": "E17EBE3B981E6B462FB98DF645CD0BE6",
+                "SourceID": "C5B329C636F611BD09157FEF071B5A7BA7D43682",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
+              "id": "670e15e6-cd31-4017-9c7b-a14aeddb9cd9",
               "count": 1,
               "front": {
-                "Name": "009 - Act 1-1.png",
-                "ID": "A9D40BC1A53DD26F531B0C90CCC9EAF2",
-                "SourceID": "C6CE01567397E4B044E89295A6351B701B4D918B",
+                "Name": "004-Act 1a The Disturbed Proprietor-1.png",
+                "ID": "67700C133C6FA8934C8802F7692F5366",
+                "SourceID": "563D833C321227BFF9181BF8DF3B2BFB802DE91C",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "009 - Act 1-2.png",
-                "ID": "3BBB72F7732A00DFA3FDECD6B8147549",
-                "SourceID": "002C1D54380713B6904A0413D8B91D3E0356C054",
+                "Name": "004-Act 1a The Disturbed Proprietor-2.png",
+                "ID": "3638CEEE0B9F39E5AB8FB3910B256B41",
+                "SourceID": "6D74DBC8C021D8DF8AC74F64D36DD5E7E15734F0",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
+              "id": "9abb3799-8a83-489b-88aa-81614d66084b",
               "count": 1,
               "front": {
-                "Name": "010 - Act 2-1.png",
-                "ID": "8C76D33AD4A53215DDAA29EC23EB21D9",
-                "SourceID": "9505776A4A815BBBB2EA8345FC528957D923E621",
+                "Name": "005-Act 2a Fleeting Glimpses-1.png",
+                "ID": "2C252AF996D40CC372127FD14756C20F",
+                "SourceID": "4CB99F7B922DABA1C5E0D8F8678DDA9F9F811341",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "010 - Act 2-2.png",
-                "ID": "09114C3DA9BE34AAA83850AA0A171561",
-                "SourceID": "7222DECC2E69560314DE07D10BDDFAA4BC827A58",
+                "Name": "005-Act 2a Fleeting Glimpses-2.png",
+                "ID": "A5C86D4F6C1822F90E8C19FDE4565C56",
+                "SourceID": "D671647E34E827587F838FB8768DE94F485B6DF6",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
+              "id": "cbbd59ed-364a-48c4-b7fe-01cf71ebefc4",
               "count": 1,
               "front": {
-                "Name": "011 - Act 3-1.png",
-                "ID": "07E52DEDED27E8DB6AFEA594C1BC12DD",
-                "SourceID": "443F8D8D0A947D3252EDE2139DF1E7C364960636",
+                "Name": "006-Act 3a Ancestral Corruption-1.png",
+                "ID": "4B81252DC69AF1607CCF0591894299E8",
+                "SourceID": "215FE82BC58AC7AD50D7DB37FF5CCD054EA841D7",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "011 - Act 3-2.png",
-                "ID": "F6FE69E6B04252612BA5E83A6477811E",
-                "SourceID": "18BD3FA7F2D07B8C689DD69D040D4154AE598EDF",
+                "Name": "006-Act 3a Ancestral Corruption-2.png",
+                "ID": "F462787000148CE146845AACB38DB2D7",
+                "SourceID": "C802590B495BB7C1D3208EF5F660DCD43C54F0AF",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
+              "id": "f50d433e-9a3c-4ce2-9316-3739e0ab50d5",
               "count": 1,
               "front": {
-                "Name": "012 - Grand Hall-1.png",
-                "ID": "DAABBB3513704EB50857965DA24B8D01",
-                "SourceID": "80FB84427DB243B41D03C21C22C9C03F5E03206D",
+                "Name": "007-Madeline Usher-1.png",
+                "ID": "0ACA58EBD0453B79953A8EA501D44600",
+                "SourceID": "3024B7EA0A3344BF78D973D579C0B31D3D5EF593",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "012 - Grand Hall-2.png",
-                "ID": "5A3C32D772254E0EF99EFF020FB44BC8",
-                "SourceID": "0C9894A1F19F21104BCB490AAA7E6159A2F54F55",
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
+              "id": "25416c78-2fc8-4a93-829e-08a1060cc7a7",
               "count": 1,
               "front": {
-                "Name": "013 - Rodericks Studio-1.png",
-                "ID": "4AD4E9093F18C13D5DE20051A5AF6638",
-                "SourceID": "379F2233CEFE8723F4118C221C1CBA78B70C9099",
+                "Name": "008-The Tarn-1.png",
+                "ID": "41B503750C4C609D87569A3DE79A977F",
+                "SourceID": "BD8A3F008166C5D7A40AD9C96C6D2BCA6E1DC753",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "013 - Rodericks Studio-2.png",
-                "ID": "86A4DD5C5F3DAA8E7136C64CC7AA5D7F",
-                "SourceID": "D812DCEDF513766AB8372A9EBFB7A910D5B62AAA",
+                "Name": "008-The Tarn-2.png",
+                "ID": "46ABF4B30169BEB780AC55471E0772AA",
+                "SourceID": "D7E12EFAE3E55F2E9A6BF56705A1A245C543721B",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
+              "id": "a00f2f83-0ec7-4e7c-b1f1-54f6d65ce0f3",
               "count": 1,
               "front": {
-                "Name": "014 - Private Library-1.png",
-                "ID": "91F398BA5F0CAA11F22B3E49B827305A",
-                "SourceID": "F9D716B096BAB2D4BB2FA5F717982A9A5D0B82E7",
+                "Name": "009-The Thing from the Tarn-1.png",
+                "ID": "C8AEDA13A80F172442CB175665A5CE65",
+                "SourceID": "E3CB97B761B9CF7020D1FDB67804E4DE703F4A1D",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "014 - Private Library-2.png",
-                "ID": "03A0C86B86488A68F7668713BC012C90",
-                "SourceID": "21751DEAD5CDF1D9A2807C3A4078865F895C1120",
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
+              "id": "14618eb1-1256-4320-8c64-ad313210dee0",
               "count": 1,
               "front": {
-                "Name": "015 - Portrait Gallery-1.png",
-                "ID": "67BE926F938F2AE9CA61B2F97159F762",
-                "SourceID": "5EFC06F970C7E6F6AC57DF38CF32F28EE2FFD2BE",
+                "Name": "010-Faded Silhouette-1.png",
+                "ID": "5F767F297A901B7E85E6FD394B65FC3B",
+                "SourceID": "6142EF6C6EC001690C75886385711FA539B4D4AD",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "015 - Portrait Gallery-2.png",
-                "ID": "9A7F81285645649753CFBE122A39E040",
-                "SourceID": "943795B68F53C3C32BD9CF8916BE594773EE5824",
+                "Name": "010-Faded Silhouette-2.png",
+                "ID": "576A407EE1085105F1269ECDA1DB165D",
+                "SourceID": "78C46A6E7B1F5D00590B809DEF209D702F65A3B1",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
+              "id": "a13bc537-850d-47d9-803d-840fcb94d623",
               "count": 1,
               "front": {
-                "Name": "016 - Banquet Hall-1.png",
-                "ID": "A4670E1046614F98A8B2B8BE648CF05D",
-                "SourceID": "20F36DE8F93BDCC3D2696BF1722FAF0496B2B7B7",
+                "Name": "011-The Mad Trist-1.png",
+                "ID": "7B04592D4FC39B370C40A94BC46007D4",
+                "SourceID": "9885897A8738A7E27B7908DC52EC29CAB6347F28",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "016 - Banquet Hall-2.png",
-                "ID": "C1026B3EDEAF0E652F2D51191F9E9B6B",
-                "SourceID": "DDAA082C104B66515443BD58EEA3BC53004BF42C",
+                "Name": "011-The Mad Trist-2.png",
+                "ID": "576A407EE1085105F1269ECDA1DB165D",
+                "SourceID": "78C46A6E7B1F5D00590B809DEF209D702F65A3B1",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
+              "id": "0f1e847e-7b40-465c-9c5e-87119d4773f5",
               "count": 1,
               "front": {
-                "Name": "017 - Manor Chapel-1.png",
-                "ID": "D8A0CC78D6C41C6EF2C22B7B5A19332A",
-                "SourceID": "1CAB2F0D3F62E97E143D5BEEFE2C57AE79D30E73",
+                "Name": "012-The Mad Trist-1.png",
+                "ID": "5A4D045AA2D3FC674EA9811CFACC7CEE",
+                "SourceID": "D1FFE5ACBB3028C40A8FE446C9FCBCAC609BCF5D",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "017 - Manor Chapel-2.png",
-                "ID": "D8EDC5CD2512FBA109813F20C7F1DD28",
-                "SourceID": "524D8A5D448ECB5A5D23558A408A52D3D0653E99",
+                "Name": "012-The Mad Trist-2.png",
+                "ID": "576A407EE1085105F1269ECDA1DB165D",
+                "SourceID": "78C46A6E7B1F5D00590B809DEF209D702F65A3B1",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
+              "id": "7cc68b35-66ff-45ba-b25a-b9773ff04fa7",
               "count": 1,
               "front": {
-                "Name": "018 - Wine Cellar-1.png",
-                "ID": "059D73410BE10C6368A10D5F9704D2DE",
-                "SourceID": "210F9CAE8E3819A8D47BCF22FBE3DC1E59392125",
+                "Name": "013-Roderick Usher-1.png",
+                "ID": "C5DAD01A1F97B9FF93CA96B10C622E1D",
+                "SourceID": "87B95BD73BB8F1784A1BA7C5A20288264A2A6506",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "018 - Wine Cellar-2.png",
-                "ID": "58A29A11D52452C6234162BF0AB7D819",
-                "SourceID": "678A55575D2A3FAA13D7C672968CAEA3B95544C7",
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
+              "id": "6e5bc48a-1ca9-4c44-ba07-770ab1cd3255",
               "count": 1,
               "front": {
-                "Name": "019 - Usher Family Crypt-1.png",
-                "ID": "DC2B642DB7EB652BBCD543C1D4E6CBBB",
-                "SourceID": "BF228C9EA8A939C22BEB4037CA0365450C510033",
+                "Name": "014-Rodericks Studio-1.png",
+                "ID": "207177F5027C49120A2CCACA0C250BF7",
+                "SourceID": "CC3C7526C559F95BD641B7DC71E7B7EB930B7B24",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "019 - Usher Family Crypt-2.png",
-                "ID": "9785E4B31741E5C1F9CEEA3B5842CE6E",
-                "SourceID": "EBF50EA2B100F2ACB40EC2F099C55689B5646EFA",
+                "Name": "014-Rodericks Studio-2.png",
+                "ID": "A3BE262AF720E341E1A95AC97F391CFA",
+                "SourceID": "C46157643B5370ED0A887833D2806E5058A5BD98",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
+              "id": "f213cbe1-a426-4579-ab10-510478f748e0",
               "count": 1,
               "front": {
-                "Name": "020 - The Tarn-1.png",
-                "ID": "4326D76CA0B8930195243ACFC044111A",
-                "SourceID": "32D8896901CB7633A2DA8ECD626611E63FD1D349",
+                "Name": "015-Private Library-1.png",
+                "ID": "577597CB2859DC3ABB7E5E448BBF0B66",
+                "SourceID": "25AD41B5B2CB33D5126079969CAC461FC601A91E",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "020 - The Tarn-2.png",
-                "ID": "80EEB837F0628B55EAFB0CD81E44C3CE",
-                "SourceID": "B266314B831E5B99813D60BA82E27A997B27ED7C",
+                "Name": "015-Private Library-2.png",
+                "ID": "EE30EB5F4049F9F00FEE41A655449D67",
+                "SourceID": "9E04152837ACD092C5C884A2AFEC28ADB35A7003",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
+              "id": "08145444-8653-4d93-8794-1fffb06154e3",
+              "count": 1,
+              "front": {
+                "Name": "016-Portrait Gallery-1.png",
+                "ID": "0BC31A47CF9BFD1E90F9D17CB32CD67F",
+                "SourceID": "DB3B5E7FD8001D31D81B411299285A5EB918FBFC",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "016-Portrait Gallery-2.png",
+                "ID": "E40A369844C0F54FB12C07BD23FF6698",
+                "SourceID": "FF518967EA7185A61F59EB3E9BB270416D2E4335",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "ad620bbb-adcc-467d-87b0-f7ab6d5b99dc",
+              "count": 1,
+              "front": {
+                "Name": "017-Banquet Hall-1.png",
+                "ID": "0139A463EC64882704450BAE768621E7",
+                "SourceID": "4126D7E22A4F1E7B5371D673F0EA9B13850C691B",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "017-Banquet Hall-2.png",
+                "ID": "092246AB039F229EBCE4FB5E8A90F8C5",
+                "SourceID": "D1B4B17F122F73E205E710D3988C06B3AD7C4D69",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "621e3dd9-ff28-481a-b1bb-d0cc7b72a8df",
+              "count": 1,
+              "front": {
+                "Name": "018-Grand Hall-1.png",
+                "ID": "02186C0CC640B1F4DB033082D8E3DE64",
+                "SourceID": "8201FC0F8A9D8EEF168410967EC66F7816F95D34",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "018-Grand Hall-2.png",
+                "ID": "C98CBF6F594106303E64137AD11ACC0E",
+                "SourceID": "07E3839509DB82C2AB9FA8D95246545D40E3E121",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "e9a6e2e9-4223-4ac5-8e60-208ce439ede5",
+              "count": 1,
+              "front": {
+                "Name": "019-Manor Chapel-1.png",
+                "ID": "F84FD5554D00F6E7B2BF370333DFF112",
+                "SourceID": "142D283D42E0EE76B34FEACEEB62C6D1BC59A8A3",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "019-Manor Chapel-2.png",
+                "ID": "D2EC25E30D8EB13760CA25E30AFAD5AF",
+                "SourceID": "ED948081BC89E2D44EB68764435EF95D8DA18F07",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "eab2545b-32ac-4804-a0c9-e9857f82fc78",
+              "count": 1,
+              "front": {
+                "Name": "020-Wine Cellar-1.png",
+                "ID": "1395BD3BE631684812AA041D4C4BE816",
+                "SourceID": "5FBB4745475B595285F5ABFEE107A3A83341E146",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "020-Wine Cellar-2.png",
+                "ID": "2FD507A26BACD2D846CED8467C4D49F0",
+                "SourceID": "7E0845775C8F63529725079EBA34E3B59CA3EFFB",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "d859e87c-4b62-473b-8c78-7d015e1ba773",
+              "count": 1,
+              "front": {
+                "Name": "021-Usher Family Crypt-1.png",
+                "ID": "4319DB4EE48A56F702CB2916ACB85840",
+                "SourceID": "0341597388E84164CDFB1DC365EC31B0C0AC2DF1",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "021-Usher Family Crypt-2.png",
+                "ID": "90D9E1C8E729A77BB92FDE0118B2C3D2",
+                "SourceID": "B6373B28BC98BFD8E038BB01D29C58718DE86E9E",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "6f5aa175-edc0-42c5-a521-c89079c10ffb",
+              "count": 3,
+              "front": {
+                "Name": "022-Luminous Phantasm-x3-1.png",
+                "ID": "ECE5348A5D5B1B19BF4434A9D1B76834",
+                "SourceID": "1D5F8F8068027A5A2C22857ED670D0D44133973B",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "7cf9af0a-1331-4647-b57f-09e632d7d3ed",
+              "count": 3,
+              "front": {
+                "Name": "023-Scion of Usher-x3-1.png",
+                "ID": "C16F0B4CEDEFE34DFFA5A8BC8F070903",
+                "SourceID": "E34883F3397ECFF9404FED750D547FEE5EDD4BEC",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "b7d7f951-2ba1-4913-a6ce-d46e3d85329f",
               "count": 2,
               "front": {
-                "Name": "021-022 - Auditory Hallucinations-x2-1.png",
-                "ID": "7BC9FDDD5B7EB0F5CB23E141449652BB",
-                "SourceID": "1F8ECD54BC21EC09DAF5048BA860880D9324E5A3",
+                "Name": "024-Secretive Steward-x2-1.png",
+                "ID": "D85CF8B40C19D437E0C2ABEBA8843A46",
+                "SourceID": "802498C5C1C804D4AC158006909F261C71DC93C5",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "_encounterback.png",
-                "ID": "DEC0E760493EA41064B29B27F44AB53B",
-                "SourceID": "609D6BD07161BF6BC0FCC12D36AE8137C162AF2D",
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
                 "Exp": "png",
-                "Width": 850,
-                "Height": 1156
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
+              "id": "cb7b9b60-7376-4af3-b3f0-ab9d145f262d",
               "count": 3,
               "front": {
-                "Name": "023-025 - Collapsing Ruin-x3-1.png",
-                "ID": "568FE84D904D76F97248C9C4D8955A8A",
-                "SourceID": "9FA4BCFDB1F5970447385FE72660BC68B93BB2CD",
+                "Name": "025-Servant of Two Masters-x3-1.png",
+                "ID": "4C1545348E49965DCAE1361C15C67CC2",
+                "SourceID": "37C308A99B9AE76D30E59AB63991B37B189E9210",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "_encounterback.png",
-                "ID": "DEC0E760493EA41064B29B27F44AB53B",
-                "SourceID": "609D6BD07161BF6BC0FCC12D36AE8137C162AF2D",
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
                 "Exp": "png",
-                "Width": 850,
-                "Height": 1156
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
+              "id": "78a96aad-94d5-479d-8a8d-a3d302de4261",
               "count": 2,
               "front": {
-                "Name": "026-027 - Decayed Legacy-x2-1.png",
-                "ID": "0395CA0AB7B760E7A03AA60228525580",
-                "SourceID": "A539D061D951B9E42694BD8DF4F7BE339A78164A",
+                "Name": "026-Auditory Hallucinations-x2-1.png",
+                "ID": "BD20B89F39E8FB9E57E97EB010B233F1",
+                "SourceID": "A190308EC102532D323F8B5997C4FEF3C06FF8DE",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "_encounterback.png",
-                "ID": "DEC0E760493EA41064B29B27F44AB53B",
-                "SourceID": "609D6BD07161BF6BC0FCC12D36AE8137C162AF2D",
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
                 "Exp": "png",
-                "Width": 850,
-                "Height": 1156
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
+              "id": "34cc9e6c-d9d3-43ac-a72b-fa0d9be802c1",
+              "count": 3,
+              "front": {
+                "Name": "027-Collapsing Ruin-x3-1.png",
+                "ID": "AE702870337D08B9028411EFA4782ECF",
+                "SourceID": "56FB5DBF4EFA47EF1B8B3F37513C3C563ED25869",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              },
+              "back": {
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
+                "Exp": "png",
+                "Width": 1644,
+                "Height": 2244
+              }
+            },
+            {
+              "id": "40d087fc-6a06-4600-992c-b00023e42ba1",
               "count": 2,
               "front": {
-                "Name": "028-029 - Desolate Heritage-x2-1.png",
-                "ID": "60FF947DF39CBA04FF379A3F0A923654",
-                "SourceID": "DF5A42728BCD0633D09110FAB2FB4B158448C512",
+                "Name": "028-Decayed Legacy-x2-1.png",
+                "ID": "1F233D3C4E2FDDC5C849492ABD11C2A4",
+                "SourceID": "1E882C9F1D1A7749D1E5430A5C8F7B742D049A60",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "_encounterback.png",
-                "ID": "DEC0E760493EA41064B29B27F44AB53B",
-                "SourceID": "609D6BD07161BF6BC0FCC12D36AE8137C162AF2D",
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
                 "Exp": "png",
-                "Width": 850,
-                "Height": 1156
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
-              "count": 3,
-              "front": {
-                "Name": "030-032 - Enervating Touch-x3-1.png",
-                "ID": "0E669260C0A55D22256699EED11C2733",
-                "SourceID": "C6A25191D9A3A9B716091B27E254A7AA2D3B77FA",
-                "Exp": "png",
-                "Width": 826,
-                "Height": 1126
-              },
-              "back": {
-                "Name": "_encounterback.png",
-                "ID": "DEC0E760493EA41064B29B27F44AB53B",
-                "SourceID": "609D6BD07161BF6BC0FCC12D36AE8137C162AF2D",
-                "Exp": "png",
-                "Width": 850,
-                "Height": 1156
-              }
-            },
-            {
+              "id": "cfa6858f-ccec-41fa-9ec1-b9bd3a89ca1e",
               "count": 2,
               "front": {
-                "Name": "033-034 - Enshrouded Host-x2-1.png",
-                "ID": "3FB6D9D1A0138683C4F9E3DBD6D29561",
-                "SourceID": "09BD3E92AF064A7568BEB58654BC424467BF874E",
+                "Name": "029-Desolate Heritage-x2-1.png",
+                "ID": "9A3C7CA365A4DA3DD29B350EDB10A01E",
+                "SourceID": "68A1E97F5FE1682D00540CAFB48DFBAFBFC249A2",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "_encounterback.png",
-                "ID": "DEC0E760493EA41064B29B27F44AB53B",
-                "SourceID": "609D6BD07161BF6BC0FCC12D36AE8137C162AF2D",
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
                 "Exp": "png",
-                "Width": 850,
-                "Height": 1156
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
+              "id": "3ce44907-93ec-4675-8d05-27bab27b6670",
               "count": 3,
               "front": {
-                "Name": "035-037 - Luminous Phantasm-x3-1.png",
-                "ID": "36BC58CF27B91A050E05FDBE2E462065",
-                "SourceID": "A1B7C8BF6494D59E20B074CCD868490B6F31A665",
+                "Name": "030-Enervating Touch-x3-1.png",
+                "ID": "5D02D09F316BE433ADC0C3702E5BE66C",
+                "SourceID": "CA1DD320111079D76082740C3EECD7844C1358C9",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "_encounterback.png",
-                "ID": "DEC0E760493EA41064B29B27F44AB53B",
-                "SourceID": "609D6BD07161BF6BC0FCC12D36AE8137C162AF2D",
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
                 "Exp": "png",
-                "Width": 850,
-                "Height": 1156
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
-              "count": 3,
-              "front": {
-                "Name": "038-040 - Morbid Acuteness-x3-1.png",
-                "ID": "A9D4A186EC9A0173E6912C3021DEFC71",
-                "SourceID": "1E6D72DEABEC58B16BB5003C8BD6D636D5DF8EC6",
-                "Exp": "png",
-                "Width": 826,
-                "Height": 1126
-              },
-              "back": {
-                "Name": "_encounterback.png",
-                "ID": "DEC0E760493EA41064B29B27F44AB53B",
-                "SourceID": "609D6BD07161BF6BC0FCC12D36AE8137C162AF2D",
-                "Exp": "png",
-                "Width": 850,
-                "Height": 1156
-              }
-            },
-            {
-              "count": 3,
-              "front": {
-                "Name": "041-043 - Nervous Affliction-x3-1.png",
-                "ID": "68AB3D349319847D4765F4136948434D",
-                "SourceID": "BDCE660CDEAD6475F6B685D504B76E6D714D8A73",
-                "Exp": "png",
-                "Width": 826,
-                "Height": 1126
-              },
-              "back": {
-                "Name": "_encounterback.png",
-                "ID": "DEC0E760493EA41064B29B27F44AB53B",
-                "SourceID": "609D6BD07161BF6BC0FCC12D36AE8137C162AF2D",
-                "Exp": "png",
-                "Width": 850,
-                "Height": 1156
-              }
-            },
-            {
-              "count": 3,
-              "front": {
-                "Name": "044-046 - Pestilent Vapor-x3-1.png",
-                "ID": "CF62507E2C5E18BCBBC3C7739D1E8045",
-                "SourceID": "79C71EE4CF8E9F0A21C69F1490DEDCBF3266BB26",
-                "Exp": "png",
-                "Width": 826,
-                "Height": 1126
-              },
-              "back": {
-                "Name": "_encounterback.png",
-                "ID": "DEC0E760493EA41064B29B27F44AB53B",
-                "SourceID": "609D6BD07161BF6BC0FCC12D36AE8137C162AF2D",
-                "Exp": "png",
-                "Width": 850,
-                "Height": 1156
-              }
-            },
-            {
-              "count": 3,
-              "front": {
-                "Name": "047-049 - Scion of Usher-x3-1.png",
-                "ID": "A325CEF1AB4B54A47B8927E8619EF465",
-                "SourceID": "2B1F46C5F38FC3971A7AA333F5F7295707BA1484",
-                "Exp": "png",
-                "Width": 826,
-                "Height": 1126
-              },
-              "back": {
-                "Name": "_encounterback.png",
-                "ID": "DEC0E760493EA41064B29B27F44AB53B",
-                "SourceID": "609D6BD07161BF6BC0FCC12D36AE8137C162AF2D",
-                "Exp": "png",
-                "Width": 850,
-                "Height": 1156
-              }
-            },
-            {
+              "id": "a12ef7da-e730-4779-b3c5-050fda83e309",
               "count": 2,
               "front": {
-                "Name": "050-051 - Secretive Steward-x2-1.png",
-                "ID": "F9F5200D412940391D295744D62C92C3",
-                "SourceID": "683BFCE825631DA4CF9A6E7AA7506E85F0968846",
+                "Name": "031-Enshrouded Host-x2-1.png",
+                "ID": "CFB1F2FCCD02DA9CC217DE2CA2D25B9E",
+                "SourceID": "AFD626C930B15D834C54F7289E9F1EF616E0F030",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "_encounterback.png",
-                "ID": "DEC0E760493EA41064B29B27F44AB53B",
-                "SourceID": "609D6BD07161BF6BC0FCC12D36AE8137C162AF2D",
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
                 "Exp": "png",
-                "Width": 850,
-                "Height": 1156
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
+              "id": "a2675097-4dd5-4c85-a875-8d3b2fdf8b9a",
               "count": 3,
               "front": {
-                "Name": "052-054 - Servant of Two Masters-x3-1.png",
-                "ID": "138A29F138F8919FC2F572252A54143A",
-                "SourceID": "6996DCE69865D8F98ACCF1E6BB55D801A9FAA046",
+                "Name": "032-Morbid Acuteness-x3-1.png",
+                "ID": "F9D99A20DD3F6E0FC32FBBD4B4980747",
+                "SourceID": "74CEE018D5E24776BF31033D10AF9F2D6089C6F7",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "_encounterback.png",
-                "ID": "DEC0E760493EA41064B29B27F44AB53B",
-                "SourceID": "609D6BD07161BF6BC0FCC12D36AE8137C162AF2D",
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
                 "Exp": "png",
-                "Width": 850,
-                "Height": 1156
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
-              "count": 1,
+              "id": "4560054e-2e00-479b-b7a2-5675f883f4f8",
+              "count": 3,
               "front": {
-                "Name": "055 - The Thing From the Tarn-1.png",
-                "ID": "70DE481D61C0AC05C2E710DE0929362A",
-                "SourceID": "1868E684FDB908646BEB1981A1D5C806E7B8B936",
+                "Name": "033-Nervous Affliction-x3-1.png",
+                "ID": "821FC4CCAF663751C6D3D2BBF61CF9B9",
+                "SourceID": "6F75313846F9CC25C3DFE119D89EFE0DAF087DFA",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "_encounterback.png",
-                "ID": "DEC0E760493EA41064B29B27F44AB53B",
-                "SourceID": "609D6BD07161BF6BC0FCC12D36AE8137C162AF2D",
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
                 "Exp": "png",
-                "Width": 850,
-                "Height": 1156
+                "Width": 1644,
+                "Height": 2244
               }
             },
             {
-              "count": 1,
+              "id": "2c232afa-57ed-4a24-b689-f719258259e7",
+              "count": 3,
               "front": {
-                "Name": "056 - Roderick Usher-1.png",
-                "ID": "27E12A8DD79FD8C6D235E8B146413148",
-                "SourceID": "534EBD2459914F763481D653550F2EB1EEB9B332",
+                "Name": "034-Pestilent Vapor-x3-1.png",
+                "ID": "913D186F90BEA1CA0A2B697B228B8D33",
+                "SourceID": "8C987E785ADEF8D4851D98118D59E0F8DF2355A0",
                 "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               },
               "back": {
-                "Name": "_encounterback.png",
-                "ID": "DEC0E760493EA41064B29B27F44AB53B",
-                "SourceID": "609D6BD07161BF6BC0FCC12D36AE8137C162AF2D",
+                "Name": "back.png",
+                "ID": "A82231BEC36CF00EA0F5795621A36510",
+                "SourceID": "63D85B15394C2B23BEC378537DFA393C22462308",
                 "Exp": "png",
-                "Width": 850,
-                "Height": 1156
-              }
-            },
-            {
-              "count": 1,
-              "front": {
-                "Name": "057 - Madeline Usher-1.png",
-                "ID": "CAA355F2831C13DB9DA9E285DDC5E55D",
-                "SourceID": "6E326BDC8EAF2871838B886CCE4519F1A497674C",
-                "Exp": "png",
-                "Width": 826,
-                "Height": 1126
-              },
-              "back": {
-                "Name": "_encounterback.png",
-                "ID": "DEC0E760493EA41064B29B27F44AB53B",
-                "SourceID": "609D6BD07161BF6BC0FCC12D36AE8137C162AF2D",
-                "Exp": "png",
-                "Width": 850,
-                "Height": 1156
-              }
-            },
-            {
-              "count": 1,
-              "front": {
-                "Name": "058 - Faded Silhouette-1.png",
-                "ID": "D43BD269D210E960B021780E13801BCE",
-                "SourceID": "1F12E4F8262062565B33F674CCCFA807890B952F",
-                "Exp": "png",
-                "Width": 826,
-                "Height": 1126
-              },
-              "back": {
-                "Name": "058 - Faded Silhouette-2.png",
-                "ID": "9CCAC53C69DC6AA57D24FF30ED8973D4",
-                "SourceID": "1D61B97573E741A6DDE605AB2B8DBB6702178B9E",
-                "Exp": "png",
-                "Width": 826,
-                "Height": 1141
-              }
-            },
-            {
-              "count": 1,
-              "front": {
-                "Name": "059 - The Mad Trist 1-1.png",
-                "ID": "369A3A3BE39D251FE2FA1EFFD6187E6B",
-                "SourceID": "6716A2EDAEA7F5991D69D70FFF50B628E55D4CC8",
-                "Exp": "png",
-                "Width": 826,
-                "Height": 1126
-              },
-              "back": {
-                "Name": "059 - The Mad Trist 1-2.png",
-                "ID": "9CCAC53C69DC6AA57D24FF30ED8973D4",
-                "SourceID": "1D61B97573E741A6DDE605AB2B8DBB6702178B9E",
-                "Exp": "png",
-                "Width": 826,
-                "Height": 1141
-              }
-            },
-            {
-              "count": 1,
-              "front": {
-                "Name": "060 - The Mad Trist 2-1.png",
-                "ID": "0865B9D53797090AD9ED8F3119085B66",
-                "SourceID": "F01DA6A966E946CB69ABB904D62FB8F07135C7FC",
-                "Exp": "png",
-                "Width": 826,
-                "Height": 1126
-              },
-              "back": {
-                "Name": "060 - The Mad Trist 2-2.png",
-                "ID": "9CCAC53C69DC6AA57D24FF30ED8973D4",
-                "SourceID": "1D61B97573E741A6DDE605AB2B8DBB6702178B9E",
-                "Exp": "png",
-                "Width": 826,
-                "Height": 1141
-              }
-            }
-          ],
-          "code": "C380050185D1C1AF"
-        }
-      ]
-    },
-    {
-      "name": "Fixes if printed before 20 Nov 2024 (see changelog)",
-      "parts": [
-        {
-          "name": "Updated chaos bag",
-          "enabled": false,
-          "cards": [
-            {
-              "id": "a4f50c16-64e8-44b3-bb67-58bf0b86ec54",
-              "count": 1,
-              "front": {
-                "Name": "002 - Guide 2-1.png",
-                "ID": "F00590C00C47B978E74BDC01CF915590",
-                "SourceID": "D70ADA791973360BBA0F4F7E8C1260537DF68FDC",
-                "Exp": "png",
-                "Width": 826,
-                "Height": 1126
-              },
-              "back": {
-                "Name": "002 - Guide 2-2.png",
-                "ID": "2991BBDD1E765C5DC6DFB8DA7D720A82",
-                "SourceID": "858A6A8BDC9BD1885B3FF10BB01928D78249D2BB",
-                "Exp": "png",
-                "Width": 826,
-                "Height": 1126
+                "Width": 1644,
+                "Height": 2244
               }
             }
           ],
@@ -809,6 +816,6 @@
     }
   ],
   "created": "2022-01-25T04:45:26.686Z",
-  "updated": "2024-11-19T20:43:40.202Z",
+  "updated": "2026-11-27T00:53:40.202Z",
   "hash": "60155e880965b5d445657d3df8f69fcc5325a4ca3966d48e966ca81a6c54802c"
 }

@@ -1,4 +1,4 @@
-import { CheckSquare, CheckSquareFill, InfoCircleFill, Person, PersonFill, Tag, TagFill } from "react-bootstrap-icons"
+import { CheckSquare, CheckSquareFill, InfoCircleFill, Person, PersonFill, Tag, TagFill, Gem } from "react-bootstrap-icons"
 
 export const AuthorIconFiltered = () => (
   <PersonFill
@@ -44,6 +44,13 @@ export const StatusIcon = () => (
 
 export const InfoIcon = () => (
   <InfoCircleFill
+    className='icon'
+    width='16'
+    height='16' />
+)
+
+export const HighresIcon = () => (
+  <Gem
     className='icon'
     width='16'
     height='16' />

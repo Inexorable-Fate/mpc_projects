@@ -34,7 +34,6 @@
       "name": "Bloodborne — City of the Unseen",
       "parts": [
         {
-          "code": "C380050185D1C1AF",
           "name": "Bloodborne campaign",
           "cards": [
             {
@@ -9157,7 +9156,8 @@
                 "Height": 1122
               }
             }
-          ]
+          ],
+          "code": "C380050185D1C1AF"
         },
         {
           "name": "Bloodborne mini-sized minis",
