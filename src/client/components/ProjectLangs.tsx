@@ -1,8 +1,8 @@
-import ISO6391 from 'iso-639-1'
 import { useContext } from 'react'
 import Badge from 'react-bootstrap/esm/Badge'
 import Button from 'react-bootstrap/esm/Button'
 import Stack from 'react-bootstrap/esm/Stack'
+import { getLanguageName } from '../language.ts'
 import { FilterContext } from './FilteredProjectList.tsx'
 
 
@@ -25,7 +25,7 @@ const ProjectLang = ({ lang }: { lang: string }) => {
   }))
   return (
     <Button variant='link' className={`p-0 m-0 lang lang-${stringToClass(lang)}`} onClick={onClick}>
-      <Badge pill bg='secondary'>{ISO6391.getNativeName(lang)}</Badge>
+      <Badge pill bg='secondary'>{getLanguageName(lang)}</Badge>
     </Button>
   )
 }

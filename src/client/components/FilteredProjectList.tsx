@@ -1,10 +1,10 @@
-import ISO6391 from 'iso-639-1'
-import React, { Dispatch, SetStateAction, createContext, useContext, useEffect, useState } from 'react'
+import React, { type Dispatch, type SetStateAction, createContext, useContext, useEffect, useState } from 'react'
 import { Funnel, FunnelFill, SortDown } from 'react-bootstrap-icons'
 import Container from 'react-bootstrap/esm/Container'
 import Nav from 'react-bootstrap/esm/Nav'
 import Navbar from 'react-bootstrap/esm/Navbar'
 import Stack from 'react-bootstrap/esm/Stack'
+import { getLanguageName } from '../language.ts'
 import { WebsiteProjects } from '../types/index.ts'
 import { CheckboxDropdown, type CheckboxState } from './CheckboxDropdown.tsx'
 import { AuthorIcon, AuthorIconFiltered, LanguageIcon, LanguageIconFiltered, StatusIcon, StatusIconFiltered, TagIcon, TagIconFiltered } from './Icons.tsx'
@@ -95,7 +95,7 @@ export const useLangFilter = (projects: WebsiteProjects.Info[]) => useState<Chec
   .distinct()
   .map(e => ({
     id: e,
-    label: ISO6391.getNativeName(e),
+    label: getLanguageName(e),
     checked: e == 'en',
   }))
   .toSorted(sortByLabel)
