@@ -1,44 +1,53 @@
-FROM node:22-alpine3.19 AS base
+FROM node:26-alpine AS base
 
 WORKDIR /app
 
-FROM base AS deps
+ENV COREPACK_HOME=/opt/corepack
 
-RUN apk add git
+RUN rm -f /usr/local/bin/yarn /usr/local/bin/yarnpkg \
+    && npm install --global corepack@latest \
+    && corepack enable \
+    && corepack install --global yarn@4.19.0 \
+    && chmod -R a+rX /opt/corepack
 
-RUN --mount=type=bind,source=package.json,target=package.json \
-    --mount=type=bind,source=yarn.lock,target=yarn.lock \
-    --mount=type=cache,target=/root/.yarn \
-    yarn install --production --frozen-lockfile
+# Install all dependencies for development and building
+FROM base AS dev_deps
 
-FROM deps AS dev_deps
+COPY package.json yarn.lock .yarnrc.yml ./
+COPY .yarn ./.yarn
 
-RUN --mount=type=bind,source=package.json,target=package.json \
-    --mount=type=bind,source=yarn.lock,target=yarn.lock \
-    --mount=type=cache,target=/root/.yarn \
-    yarn install --frozen-lockfile
+RUN --mount=type=cache,target=/root/.yarn/berry \
+    yarn install --immutable
 
+# Production build
 FROM dev_deps AS build
 
 COPY . .
 
 RUN node --run build
 
-FROM base AS shared
+# Install production dependencies only
+FROM base AS prod_deps
 
-COPY package.json .
+COPY package.json yarn.lock .yarnrc.yml ./
+COPY .yarn ./.yarn
 
-FROM shared AS dev
+RUN --mount=type=cache,target=/root/.yarn/berry \
+    yarn install --immutable
+
+RUN yarn install --immutable --mode=skip-build
+
+# Development image
+FROM base AS dev
 
 ENV NODE_ENV=development
 
-RUN chown node:node .
+COPY --from=dev_deps --chown=node:node /app/node_modules ./node_modules
+
+COPY --chown=node:node tsconfig.json .
+COPY --chown=node:node tsconfig.node.json .
 
 USER node
-
-COPY tsconfig.json .
-COPY tsconfig.node.json .
-COPY --from=dev_deps --chown=node /app/node_modules ./node_modules
 
 VOLUME /bin
 VOLUME /app/projects
@@ -49,15 +58,17 @@ VOLUME /app/index.html
 VOLUME /app/vite.config.ts
 VOLUME /app/vite.config.server.ts
 
-CMD yarn dev
+CMD ["yarn", "dev"]
 
-FROM shared AS prod
+# Production image
+FROM base AS prod
 
 ENV NODE_ENV=production
 
+COPY --from=prod_deps --chown=node:node /app/node_modules ./node_modules
+COPY --from=build --chown=node:node /app/dist ./dist
+COPY --chown=node:node package.json .
+
 USER node
 
-COPY --from=deps /app/node_modules ./node_modules
-COPY --from=build /app/dist ./dist
-
-CMD node --run start
+CMD ["node", "--run", "start"]
