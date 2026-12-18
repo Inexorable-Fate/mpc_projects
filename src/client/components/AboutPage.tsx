@@ -1,4 +1,4 @@
-import { AppContainer } from './AppContainer'
+import { AppContainer } from './AppContainer.tsx'
 
 export const AboutPage = () => (
   <AppContainer displayAnnouncements={false}>

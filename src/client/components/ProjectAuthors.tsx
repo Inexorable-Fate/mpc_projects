@@ -1,6 +1,6 @@
 import { useContext } from 'react'
 import Button from 'react-bootstrap/esm/Button'
-import { FilterContext } from './FilteredProjectList'
+import { FilterContext } from './FilteredProjectList.tsx'
 
 const ProjectAuthor = ({ author }: { author: string }) => {
   const { authorFilter, setAuthorFilter } = useContext(FilterContext)

@@ -1,7 +1,7 @@
-import { Dispatch, SetStateAction } from 'react'
+import { type Dispatch, type SetStateAction } from 'react'
 import Alert from 'react-bootstrap/Alert'
 import Container from 'react-bootstrap/esm/Container'
-import { ChangelogIcon, InfoIcon, HighresIcon } from './Icons'
+import { ChangelogIcon, HighresIcon } from './Icons.tsx'
 
 interface AlertProps {
   displayAnnouncements: boolean,

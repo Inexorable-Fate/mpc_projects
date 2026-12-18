@@ -1,9 +1,9 @@
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useState, type ReactElement } from 'react'
 import Nav from 'react-bootstrap/Nav'
+import Accordion from 'react-bootstrap/esm/Accordion'
+import type { AccordionEventKey } from 'react-bootstrap/esm/AccordionContext'
 import Row from 'react-bootstrap/esm/Row'
 import { AppContainer } from './AppContainer'
-import Accordion from 'react-bootstrap/esm/Accordion'
-import { AccordionEventKey } from 'react-bootstrap/esm/AccordionContext'
 
 function* nodeIterator(result: XPathResult) {
   let thisNode = result.iterateNext()
@@ -14,7 +14,7 @@ function* nodeIterator(result: XPathResult) {
 }
 
 const SideNav = () => {
-  const [nav, setNav] = useState<JSX.Element | null>(null)
+  const [nav, setNav] = useState<ReactElement | null>(null)
   useEffect(() => {
     const items = []
     const iterator = document.evaluate('//section', document, null, XPathResult.ORDERED_NODE_ITERATOR_TYPE, null)

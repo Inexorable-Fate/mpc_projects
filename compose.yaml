@@ -12,6 +12,13 @@ services:
     build:
       target: dev
     volumes:
+      # Package manager configuration
+      - ./package.json:/app/package.json
+      - ./yarn.lock:/app/yarn.lock
+      - ./.yarnrc.yml:/app/.yarnrc.yml
+      - ./.yarn:/app/.yarn
+
+      # Source files
       - ./bin:/app/bin
       - ./projects:/app/projects
       - ./public:/app/public

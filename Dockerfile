@@ -1,44 +1,58 @@
-FROM node:22-alpine3.19 AS base
+FROM node:26-alpine AS base
 
 WORKDIR /app
 
-FROM base AS deps
+ENV COREPACK_HOME=/opt/corepack
 
-RUN apk add git
+RUN rm -f /usr/local/bin/yarn /usr/local/bin/yarnpkg \
+    && npm install --global corepack@latest \
+    && corepack enable \
+    && corepack install --global yarn@4.19.0 \
+    && chown -R node:node /opt/corepack
 
-RUN --mount=type=bind,source=package.json,target=package.json \
-    --mount=type=bind,source=yarn.lock,target=yarn.lock \
-    --mount=type=cache,target=/root/.yarn \
-    yarn install --production --frozen-lockfile
+# Install all dependencies for development and building
+FROM base AS dev_deps
 
-FROM deps AS dev_deps
+RUN apk add --no-cache git
 
-RUN --mount=type=bind,source=package.json,target=package.json \
-    --mount=type=bind,source=yarn.lock,target=yarn.lock \
-    --mount=type=cache,target=/root/.yarn \
-    yarn install --frozen-lockfile
+COPY package.json yarn.lock .yarnrc.yml ./
+COPY .yarn ./.yarn
 
+RUN --mount=type=cache,target=/root/.yarn/berry \
+    yarn install --immutable
+
+# Production build
 FROM dev_deps AS build
 
 COPY . .
 
 RUN node --run build
 
-FROM base AS shared
+# Install production dependencies only
+FROM base AS prod_deps
 
-COPY package.json .
+ENV NODE_ENV=production
 
-FROM shared AS dev
+RUN apk add --no-cache git
+
+COPY package.json yarn.lock .yarnrc.yml ./
+COPY .yarn ./.yarn
+
+RUN --mount=type=cache,target=/root/.yarn/berry \
+    yarn workspaces focus --production \
+    && find node_modules -type f -name '*.map' -delete
+
+# Development image
+FROM base AS dev
 
 ENV NODE_ENV=development
 
-RUN chown node:node .
+COPY --from=dev_deps --chown=node:node /app/node_modules ./node_modules
+
+COPY --chown=node:node tsconfig.json .
+COPY --chown=node:node tsconfig.node.json .
 
 USER node
-
-COPY tsconfig.json .
-COPY tsconfig.node.json .
-COPY --from=dev_deps --chown=node /app/node_modules ./node_modules
 
 VOLUME /bin
 VOLUME /app/projects
@@ -49,15 +63,17 @@ VOLUME /app/index.html
 VOLUME /app/vite.config.ts
 VOLUME /app/vite.config.server.ts
 
-CMD yarn dev
+CMD ["yarn", "dev"]
 
-FROM shared AS prod
+# Production image
+FROM node:26-alpine AS prod
+
+WORKDIR /app
 
 ENV NODE_ENV=production
 
-USER node
+COPY --from=prod_deps --chown=65532:65532 /app/node_modules ./node_modules
+COPY --from=build --chown=65532:65532 /app/dist ./dist
+COPY --chown=65532:65532 package.json .
 
-COPY --from=deps /app/node_modules ./node_modules
-COPY --from=build /app/dist ./dist
-
-CMD node --run start
+CMD ["dist/server/main.js"]
