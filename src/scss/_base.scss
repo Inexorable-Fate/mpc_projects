@@ -105,6 +105,13 @@ code {
   fill: var(--bs-emphasis-color);
 }
 
+[data-bs-theme='dark'] {
+  .siteLogo,
+  .siteTitle {
+    filter: brightness(0) invert(1);
+  }
+}
+
 .siteLogo {
   margin-right: 16px;
 }
