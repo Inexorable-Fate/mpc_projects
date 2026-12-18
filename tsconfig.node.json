@@ -8,9 +8,13 @@
     "allowSyntheticDefaultImports": true,
     "strictNullChecks": true,
     "resolveJsonModule": true,
+    "allowImportingTsExtensions": true,
+    "rewriteRelativeImportExtensions": true,
+    "types": ["node"]
   },
   "include": [
     "vite.config.ts",
+    "bin/**/*.ts",
     "vite-plugin-project-builder/**/*.ts"
   ]
 }
