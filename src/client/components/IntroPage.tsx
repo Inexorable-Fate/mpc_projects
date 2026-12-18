@@ -1,28 +1,7 @@
 import { type ChangeEvent, useContext } from 'react'
 import Form from 'react-bootstrap/esm/Form'
 import { AppContainer } from './AppContainer.tsx'
-import { AppContainer } from './AppContainer'
-
-const introKey = 'intro'
-
-export const IntroContext = createContext<[boolean, React.Dispatch<React.SetStateAction<boolean>>]>([
-  false,
-  () => { throw Error() },
-])
-
-const initIntro = () => {
-  const value = localStorage.getItem(introKey)
-  const showIntro = value !== null ? JSON.parse(value) : true
-  return showIntro
-}
-
-export const useIntro = (): [boolean, React.Dispatch<React.SetStateAction<boolean>>] => {
-  const [intro, setIntro] = useState(initIntro)
-  useEffect(() => {
-    localStorage.setItem(introKey, JSON.stringify(intro))
-  }, [intro])
-  return [intro, setIntro]
-}
+import { IntroContext } from './IntroContext.tsx'
 
 const IntroHide = () => {
   const [intro, setIntro] = useContext(IntroContext)
