@@ -8,10 +8,12 @@ RUN rm -f /usr/local/bin/yarn /usr/local/bin/yarnpkg \
     && npm install --global corepack@latest \
     && corepack enable \
     && corepack install --global yarn@4.19.0 \
-    && chmod -R a+rX /opt/corepack
+    && chown -R node:node /opt/corepack
 
 # Install all dependencies for development and building
 FROM base AS dev_deps
+
+RUN apk add --no-cache git
 
 COPY package.json yarn.lock .yarnrc.yml ./
 COPY .yarn ./.yarn
@@ -29,13 +31,16 @@ RUN node --run build
 # Install production dependencies only
 FROM base AS prod_deps
 
+ENV NODE_ENV=production
+
+RUN apk add --no-cache git
+
 COPY package.json yarn.lock .yarnrc.yml ./
 COPY .yarn ./.yarn
 
 RUN --mount=type=cache,target=/root/.yarn/berry \
-    yarn install --immutable
-
-RUN yarn install --immutable --mode=skip-build
+    yarn workspaces focus --production \
+    && find node_modules -type f -name '*.map' -delete
 
 # Development image
 FROM base AS dev
@@ -61,14 +66,14 @@ VOLUME /app/vite.config.server.ts
 CMD ["yarn", "dev"]
 
 # Production image
-FROM base AS prod
+FROM node:26-alpine AS prod
+
+WORKDIR /app
 
 ENV NODE_ENV=production
 
-COPY --from=prod_deps --chown=node:node /app/node_modules ./node_modules
-COPY --from=build --chown=node:node /app/dist ./dist
-COPY --chown=node:node package.json .
+COPY --from=prod_deps --chown=65532:65532 /app/node_modules ./node_modules
+COPY --from=build --chown=65532:65532 /app/dist ./dist
+COPY --chown=65532:65532 package.json .
 
-USER node
-
-CMD ["node", "--run", "start"]
+CMD ["dist/server/main.js"]
