@@ -1,5 +1,5 @@
 import { useQuery } from '@tanstack/react-query'
-import { WebsiteProjects } from './types'
+import { WebsiteProjects } from './types/index.ts'
 
 export const useProjects = () => {
   return useQuery({

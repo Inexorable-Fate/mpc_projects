@@ -1,8 +1,9 @@
 import { useState } from 'react'
+import type { ChangeEvent, Dispatch, SetStateAction } from 'react'
 import Button from 'react-bootstrap/esm/Button'
 import Form from 'react-bootstrap/esm/Form'
 import Modal from 'react-bootstrap/esm/Modal'
-import { ExtensionProjects, WebsiteProjects } from '../types'
+import { ExtensionProjects, WebsiteProjects } from '../types/index.ts'
 
 const downloadProject = async (project: WebsiteProjects.Info, checked: boolean[][], onClose: () => void) => {
   const r = await fetch(`/projects/${project.filename}`)

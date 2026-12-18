@@ -5,31 +5,10 @@ import Container from 'react-bootstrap/esm/Container'
 import Nav from 'react-bootstrap/esm/Nav'
 import Navbar from 'react-bootstrap/esm/Navbar'
 import Stack from 'react-bootstrap/esm/Stack'
-import { WebsiteProjects } from '../types'
-import { CheckboxDropdown, CheckboxState } from './CheckboxDropdown'
-import { AuthorIcon, AuthorIconFiltered, LanguageIcon, LanguageIconFiltered, StatusIcon, StatusIconFiltered, TagIcon, TagIconFiltered } from './Icons'
-import { ProjectList } from './ProjectList'
-
-declare global {
-  interface Array<T> {
-    toSorted(compareFn?: ((a: T, b: T) => number) | undefined): Array<T>
-    distinct(): Array<T>
-  }
-}
-
-Array.prototype.toSorted = function <T>(compareFn?: ((a: T, b: T) => number) | undefined): Array<T> {
-  const copy = [...this]
-  copy.sort(compareFn)
-  return copy
-}
-
-const distinct = function <T>(value: T, index: number, self: Array<T>) {
-  return self.indexOf(value) == index
-}
-
-Array.prototype.distinct = function <T>(): Array<T> {
-  return this.filter(distinct)
-}
+import { WebsiteProjects } from '../types/index.ts'
+import { CheckboxDropdown, type CheckboxState } from './CheckboxDropdown.tsx'
+import { AuthorIcon, AuthorIconFiltered, LanguageIcon, LanguageIconFiltered, StatusIcon, StatusIconFiltered, TagIcon, TagIconFiltered } from './Icons.tsx'
+import { ProjectList } from './ProjectList.tsx'
 
 const sortByLabel = (a: CheckboxState, b: CheckboxState) => a.label == b.label ? 0 : a.label > b.label ? 1 : -1
 

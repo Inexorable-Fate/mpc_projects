@@ -1,7 +1,7 @@
-import { useProjects } from '../projects'
-import { AppContainer } from './AppContainer'
-import { CircularProgressIndicator } from './CircularProgressIndicator'
-import { FilteredProjectListContainer } from './FilteredProjectList'
+import { useProjects } from '../projects.ts'
+import { AppContainer } from './AppContainer.tsx'
+import { CircularProgressIndicator } from './CircularProgressIndicator.tsx'
+import { FilteredProjectListContainer } from './FilteredProjectList.tsx'
 
 export const ProjectsPage = () => {
   const { isLoading, data } = useProjects()

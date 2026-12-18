@@ -1,10 +1,10 @@
-import { Dispatch, SetStateAction } from 'react'
+import { type Dispatch, type SetStateAction } from 'react'
 import { Nav, NavLink } from 'react-bootstrap'
 import Container from 'react-bootstrap/esm/Container'
 import Form from 'react-bootstrap/esm/Form'
 import Navbar from 'react-bootstrap/esm/Navbar'
 import NavbarCollapse from 'react-bootstrap/esm/NavbarCollapse'
-import { Branding } from './Branding'
+import { Branding } from './Branding.tsx'
 
 interface HeaderProps {
   showSearch: boolean

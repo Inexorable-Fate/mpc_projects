@@ -1,7 +1,7 @@
 import Col from 'react-bootstrap/esm/Col'
 import Row from 'react-bootstrap/esm/Row'
-import { WebsiteProjects } from '../types'
-import { ProjectCard } from './ProjectCard'
+import { WebsiteProjects } from '../types/index.ts'
+import { ProjectCard } from './ProjectCard.tsx'
 
 interface ProjectListProps {
   projects: WebsiteProjects.Info[]

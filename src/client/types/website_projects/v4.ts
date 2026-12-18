@@ -1,4 +1,4 @@
-import { V3 } from '../extension_projects'
+import { V3 } from '../extension_projects/index.ts'
 
 export interface Part extends V3.Part {
   enabled?: boolean

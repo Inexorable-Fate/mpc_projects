@@ -1,11 +1,10 @@
 import { useState } from 'react'
 import Container from 'react-bootstrap/esm/Container'
 import Stack from 'react-bootstrap/esm/Stack'
-import { useProjects } from '../projects'
-import { CircularProgressIndicator } from './CircularProgressIndicator'
-import { Header } from './Header'
-import { ProjectList } from './ProjectList'
-import { Announcements } from './Announcements'
+import { useProjects } from '../projects.ts'
+import { Announcements } from './Announcements.tsx'
+import { CircularProgressIndicator } from './CircularProgressIndicator.tsx'
+import { Header } from './Header.tsx'
 
 interface SearchProjectListProps {
   search: string

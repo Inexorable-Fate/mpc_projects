@@ -1,10 +1,9 @@
-import { useQuery } from "@tanstack/react-query"
-import Button from "react-bootstrap/esm/Button"
-import Modal from "react-bootstrap/esm/Modal"
-import Markdown from "react-markdown"
-import { WebsiteProjects } from "../types"
-import { CircularProgressIndicator } from "./CircularProgressIndicator"
-
+import { useQuery } from '@tanstack/react-query'
+import Button from 'react-bootstrap/esm/Button'
+import Modal from 'react-bootstrap/esm/Modal'
+import Markdown from 'marked-react'
+import { WebsiteProjects } from '../types/index.ts'
+import { CircularProgressIndicator } from './CircularProgressIndicator.tsx'
 
 interface ProjectChangelogProps {
   project: WebsiteProjects.Info

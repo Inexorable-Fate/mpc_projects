@@ -1,4 +1,4 @@
-import { V1 } from '../extension_projects'
+import { V1 } from '../extension_projects/index.ts'
 
 export interface Project {
   version: 1

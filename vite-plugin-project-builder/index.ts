@@ -3,8 +3,8 @@ import { glob } from 'glob'
 import fs from 'node:fs/promises'
 import path from 'node:path'
 import { PluginOption, ResolvedConfig } from 'vite'
-import { ExtensionProjects, WebsiteProjects } from './types'
-import { hashJson, isProjectFile, readJson, writeJson } from './util'
+import { ExtensionProjects, WebsiteProjects } from './types/index.ts'
+import { hashJson, isProjectFile, readJson, writeJson } from './util.ts'
 import data from 'mpc_api/data'
 
 const getSize = (code: string) => data.units['mpc'].find(e => e.code == code)?.name ?? 'Unknown'
@@ -356,7 +356,9 @@ export const projectsBuilder = ({ projectsDir, projectsFilename }: ProjectsBuild
       })
     },
     handleHotUpdate: async ({ file, server }) => {
-      if (isProjectFile(projectsDir, path.relative(viteConfig.envDir, file))) {
+      const envDir = viteConfig.envDir || viteConfig.root || process.cwd()
+
+      if (isProjectFile(projectsDir, path.relative(envDir, file))) {
         console.log(`Project changed: ${file}. Reloading`)
         server.hot.send({
           type: 'full-reload',
