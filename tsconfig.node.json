@@ -5,7 +5,6 @@
     "target": "ESNext",
     "module": "ESNext",
     "moduleResolution": "bundler",
-    "allowSyntheticDefaultImports": true,
     "strictNullChecks": true,
     "resolveJsonModule": true,
     "allowImportingTsExtensions": true,

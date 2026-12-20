@@ -1,5 +1,4 @@
 import react from '@vitejs/plugin-react'
-import path from 'node:path'
 import { defineConfig } from 'vite'
 import { projectsBuilder } from './vite-plugin-project-builder/index.ts'
 
@@ -11,7 +10,7 @@ export default defineConfig({
   plugins: [
     react(),
     projectsBuilder({
-      projectsDir: path.join('projects'),
+      projectsDir: 'projects',
       projectsFilename: 'projects.json',
     }),
   ],
