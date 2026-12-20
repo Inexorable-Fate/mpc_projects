@@ -26,6 +26,6 @@ services:
       - ./src:/app/src
       - ./vite-plugin-project-builder:/app/vite-plugin-project-builder
       - ./index.html:/app/index.html
-      - ./projects.schema.json:/app/projects.schema.json:ro
+      - ./projects.schema.json:/app/projects.schema.json:rw
       - ./vite.config.ts:/app/vite.config.ts:ro
       - ./vite.config.server.ts:/app/vite.config.server.ts:ro
