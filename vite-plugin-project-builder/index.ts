@@ -1,5 +1,5 @@
 import envVar from 'env-var'
-import { glob } from 'glob'
+import { glob } from 'node:fs/promises'
 import fs from 'node:fs/promises'
 import path from 'node:path'
 import { PluginOption, ResolvedConfig } from 'vite'
@@ -276,10 +276,14 @@ const readProject = async (projectsDir: string, filename: string, updateProject:
 }
 
 const readProjectList = async (projectsDir: string, updateProject: boolean) => {
-  const allProjects = await glob(path.resolve(projectsDir, '*/*.json'))
-  return await Promise
-    .all(allProjects.map((filename) => readProject(projectsDir, filename, updateProject)))
-    .then(e => e.filter((e): e is ProjectWithFilename => e != null))
+  const projects: ProjectWithFilename[] = []
+
+  for await (const filename of glob(path.resolve(projectsDir, '*/*.json'))) {
+    const project = await readProject(projectsDir, filename, updateProject)
+    if (project) projects.push(project)
+  }
+
+  return projects
 }
 
 interface ProjectsBuilderOptions {

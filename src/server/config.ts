@@ -5,7 +5,7 @@ export default {
   refreshProjects: envVar.get('REFRESH_PROJECTS').default('true').asBool() ? {
     expression: envVar.get('REFRESH_PROJECTS_EXPRESSION').required().asString(),
     scheduled: envVar.get('REFRESH_PROJECTS_SCHEDULED').default('false').asBool(),
-    immediatly: envVar.get('REFRESH_PROJECTS_IMMEDIATLY').default('false').asBool(),
+    immediately: envVar.get('REFRESH_PROJECTS_IMMEDIATLY').default('false').asBool(),
     baseUrl: envVar.get('REFRESH_PROJECTS_BASE_URL').required().asUrlString(),
     mailer: envVar.get('MAILER').default('true').asBool() ? {
       baseUrl: envVar.get('MAILER_BASE_URL').required().asString(),

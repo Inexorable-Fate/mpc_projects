@@ -1,15 +1,12 @@
 import { load } from 'cheerio'
-import { glob } from 'glob'
 import cron from 'node-cron'
+import { glob } from 'node:fs/promises'
 import path from 'node:path'
 import nodemailer from 'nodemailer'
-import { Agent, fetch, setGlobalDispatcher } from 'undici'
-import { v4 as uuidv4 } from 'uuid'
+import { randomUUIDv7 } from 'node:crypto'
 import { WebsiteProjects } from '../client/types/index.ts'
 import config from './config.ts'
 import { readJson } from './util.ts'
-
-setGlobalDispatcher(new Agent({ connect: { timeout: 120_000 } }))
 
 export const updateEnv = async (values: { [key: string]: string | undefined }) => {
   Object.entries(values).forEach(([key, value]) => {
@@ -26,7 +23,7 @@ const readProjectList = async (): Promise<{ [projectId: string]: string }> => {
     const projectData: WebsiteProjects.Info[] = await readJson(path.join('./dist/client', 'projects.json'))
     return Object.fromEntries(projectData.flatMap(project => Object.entries(project.projectIds)))
   } else {
-    const allProjects = await glob(path.resolve('./projects', '*/*.json'))
+    const allProjects = await Array.fromAsync(glob(path.resolve('./projects', '*/*.json')))
     const projectIds = await Promise.all(allProjects.map(async filename => {
       const project: WebsiteProjects.Latest.Project = await readJson(filename)
       return Object.entries(project.projectIds)
@@ -130,7 +127,7 @@ const refreshCookie = async (baseUrl: string) => {
     return
   }
 
-  const code = process.env.REFRESH_PROJECTS_CODE ?? uuidv4()
+  const code = process.env.REFRESH_PROJECTS_CODE ?? randomUUIDv7()
   console.log('setting code', code)
   await updateEnv({
     REFRESH_PROJECTS_CODE: code,
@@ -167,15 +164,34 @@ const refreshCookie = async (baseUrl: string) => {
   return
 }
 
+const scheduleTask = (
+  expression: string,
+  callback: () => void,
+  options: {
+    name: string,
+    scheduled: boolean,
+    runOnInit: boolean,
+  },
+) => {
+  const task = options.scheduled
+    ? cron.schedule(expression,
+      callback, { name: options.name })
+    : cron.createTask(expression, callback, { name: options.name })
+
+  if (options.runOnInit) void task.execute()
+
+  return task
+}
+
 if (config.refreshProjects) {
-  cron.schedule(config.refreshProjects.expression, () => refreshProjects(config.refreshProjects!.baseUrl), {
+  scheduleTask(config.refreshProjects.expression, () => refreshProjects(config.refreshProjects!.baseUrl), {
     name: 'refreshProjects',
     scheduled: config.refreshProjects.scheduled,
-    runOnInit: config.refreshProjects.immediatly,
+    runOnInit: config.refreshProjects.immediately,
   })
-  cron.schedule('0 0 * * *', () => refreshCookie(config.refreshProjects!.baseUrl), {
+  scheduleTask('0 0 * * *', () => refreshCookie(config.refreshProjects!.baseUrl), {
     name: 'refreshCookie',
     scheduled: config.refreshProjects.scheduled,
-    runOnInit: config.refreshProjects.immediatly,
+    runOnInit: config.refreshProjects.immediately,
   })
 }
