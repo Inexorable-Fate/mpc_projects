@@ -6,6 +6,7 @@ WORKDIR /app
 FROM base AS corepack
 
 ENV COREPACK_HOME=/opt/corepack
+ENV YARN_CACHE_FOLDER=/yarn-cache
 
 COPY package.json .
 
@@ -23,7 +24,7 @@ RUN apk add --no-cache git
 COPY package.json yarn.lock .yarnrc.yml ./
 COPY .yarn ./.yarn
 
-RUN --mount=type=cache,target=/root/.yarn/berry \
+RUN --mount=type=cache,id=yarn-cache,target=/yarn-cache,sharing=locked \
     yarn install --immutable
 
 # Production build
@@ -34,16 +35,11 @@ COPY . .
 RUN node --run build
 
 # Install production dependencies only
-FROM corepack AS prod_deps
+FROM dev_deps AS prod_deps
 
 ENV NODE_ENV=production
 
-RUN apk add --no-cache git
-
-COPY package.json yarn.lock .yarnrc.yml ./
-COPY .yarn ./.yarn
-
-RUN --mount=type=cache,target=/root/.yarn/berry \
+RUN --mount=type=cache,id=yarn-cache,target=/yarn-cache,sharing=locked \
     yarn workspaces focus --production \
     && find node_modules -type f -name '*.map' -delete
 
@@ -56,6 +52,8 @@ COPY --from=dev_deps --chown=node:node /app/node_modules ./node_modules
 
 COPY --chown=node:node tsconfig.json .
 COPY --chown=node:node tsconfig.node.json .
+
+RUN chown node:node /app
 
 USER node
 
