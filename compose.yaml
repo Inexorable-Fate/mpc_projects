@@ -9,15 +9,23 @@ services:
 
   dev:
     extends: app
+    init: true
     build:
       target: dev
     volumes:
+      # Package manager configuration
+      - ./package.json:/app/package.json:ro
+      - ./yarn.lock:/app/yarn.lock:ro
+      - ./.yarnrc.yml:/app/.yarnrc.yml:ro
+      - ./.yarn:/app/.yarn
+
+      # Source files
       - ./bin:/app/bin
       - ./projects:/app/projects
       - ./public:/app/public
       - ./src:/app/src
       - ./vite-plugin-project-builder:/app/vite-plugin-project-builder
       - ./index.html:/app/index.html
-      - ./projects.schema.json:/app/projects.schema.json
-      - ./vite.config.ts:/app/vite.config.ts
-      - ./vite.config.server.ts:/app/vite.config.server.ts
+      - ./projects.schema.json:/app/projects.schema.json:ro
+      - ./vite.config.ts:/app/vite.config.ts:ro
+      - ./vite.config.server.ts:/app/vite.config.server.ts:ro

@@ -1,4 +1,4 @@
-import React, { FormEventHandler, useEffect, useRef, useState } from 'react'
+import React, { type ChangeEventHandler, useEffect, useRef, useState } from 'react'
 import Button from 'react-bootstrap/esm/Button'
 import ButtonGroup from 'react-bootstrap/esm/ButtonGroup'
 import Dropdown from 'react-bootstrap/esm/Dropdown'
@@ -176,7 +176,7 @@ export const CheckboxDropdown = ({ type, label, items, onChecked, onSelectNone }
             type={type}
             as={CheckDropdownItem}
             checked={i.checked}
-            onChange={onChecked as unknown as FormEventHandler<HTMLElement>}
+            onChange={onChecked as unknown as ChangeEventHandler<HTMLElement>}
           >
             {i.label}
           </Dropdown.Item>

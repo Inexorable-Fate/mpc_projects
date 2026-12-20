@@ -1,4 +1,4 @@
-import { V2 } from '../website_projects'
+import { V2 } from '../website_projects/index.ts'
 
 export interface Option {
   name: string

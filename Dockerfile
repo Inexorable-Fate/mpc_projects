@@ -1,63 +1,75 @@
-FROM node:22-alpine3.19 AS base
+FROM node:26-alpine AS base
 
 WORKDIR /app
 
-FROM base AS deps
+# Corepack and Yarn setup
+FROM base AS corepack
 
-RUN apk add git
+ENV COREPACK_HOME=/opt/corepack
 
-RUN --mount=type=bind,source=package.json,target=package.json \
-    --mount=type=bind,source=yarn.lock,target=yarn.lock \
-    --mount=type=cache,target=/root/.yarn \
-    yarn install --production --frozen-lockfile
+COPY package.json .
 
-FROM deps AS dev_deps
+RUN rm -f /usr/local/bin/yarn /usr/local/bin/yarnpkg \
+    && npm install --global corepack@latest \
+    && corepack enable \
+    && corepack install \
+    && chown -R node:node /opt/corepack
 
-RUN --mount=type=bind,source=package.json,target=package.json \
-    --mount=type=bind,source=yarn.lock,target=yarn.lock \
-    --mount=type=cache,target=/root/.yarn \
-    yarn install --frozen-lockfile
+# Install all dependencies for development and building
+FROM corepack AS dev_deps
 
+RUN apk add --no-cache git
+
+COPY package.json yarn.lock .yarnrc.yml ./
+COPY .yarn ./.yarn
+
+RUN --mount=type=cache,target=/root/.yarn/berry \
+    yarn install --immutable
+
+# Production build
 FROM dev_deps AS build
 
 COPY . .
 
 RUN node --run build
 
-FROM base AS shared
-
-COPY package.json .
-
-FROM shared AS dev
-
-ENV NODE_ENV=development
-
-RUN chown node:node .
-
-USER node
-
-COPY tsconfig.json .
-COPY tsconfig.node.json .
-COPY --from=dev_deps --chown=node /app/node_modules ./node_modules
-
-VOLUME /bin
-VOLUME /app/projects
-VOLUME /app/public
-VOLUME /app/src
-VOLUME /app/vite-plugin-project-builder
-VOLUME /app/index.html
-VOLUME /app/vite.config.ts
-VOLUME /app/vite.config.server.ts
-
-CMD yarn dev
-
-FROM shared AS prod
+# Install production dependencies only
+FROM corepack AS prod_deps
 
 ENV NODE_ENV=production
 
+RUN apk add --no-cache git
+
+COPY package.json yarn.lock .yarnrc.yml ./
+COPY .yarn ./.yarn
+
+RUN --mount=type=cache,target=/root/.yarn/berry \
+    yarn workspaces focus --production \
+    && find node_modules -type f -name '*.map' -delete
+
+# Development image
+FROM corepack AS dev
+
+ENV NODE_ENV=development
+
+COPY --from=dev_deps --chown=node:node /app/node_modules ./node_modules
+
+COPY --chown=node:node tsconfig.json .
+COPY --chown=node:node tsconfig.node.json .
+
 USER node
 
-COPY --from=deps /app/node_modules ./node_modules
-COPY --from=build /app/dist ./dist
+CMD ["yarn", "dev"]
 
-CMD node --run start
+# Production image
+FROM base AS prod
+
+ENV NODE_ENV=production
+
+COPY --from=prod_deps --chown=node:node /app/node_modules ./node_modules
+COPY --from=build --chown=node:node /app/dist ./dist
+COPY --chown=node:node package.json .
+
+USER node
+
+CMD ["dist/server/main.js"]

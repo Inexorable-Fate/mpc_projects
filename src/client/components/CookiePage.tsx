@@ -1,6 +1,6 @@
-import { ChangeEvent, FormEvent, useEffect, useState } from 'react';
+import { type ChangeEvent, type SubmitEvent, useEffect, useState } from 'react';
 import { useSearch } from 'wouter';
-import { AppContainer } from './AppContainer';
+import { AppContainer } from './AppContainer.tsx';
 
 type Result = 'success' | 'invalid_code' | 'invalid_cookie' | 'unknown' | null
 
@@ -16,7 +16,7 @@ export const CookiePage = () => {
 
   const onCookieChange = (e: ChangeEvent<HTMLInputElement>) => setCookie(e.currentTarget.value)
 
-  const onSubmit = (e: FormEvent) => e.preventDefault()
+  const onSubmit = (e: SubmitEvent<HTMLFormElement>) => e.preventDefault()
 
   const onClick = async () => {
     const result = await fetch('/set_cookie', {

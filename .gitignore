@@ -8,3 +8,5 @@
 deploy.json
 deploy.key
 *.env
+
+.yarn/install-state.gz

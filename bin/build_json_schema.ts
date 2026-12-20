@@ -1,12 +1,12 @@
-import Ajv, { SchemaObject } from 'ajv'
+import Ajv, { type SchemaObject } from 'ajv'
 import standaloneCode from 'ajv/dist/standalone'
 import { program } from 'commander'
 import fs from 'node:fs/promises'
 import path from 'node:path'
+import { parseTsconfig, TsConfigJson } from 'get-tsconfig'
 import TJS from 'typescript-json-schema'
 
-
-interface ValidatorConifg {
+interface ValidatorConfig {
   action: 'validator'
   input: string
   type: string
@@ -21,21 +21,27 @@ interface JSONConfig {
   output: string
 }
 
-const settings: TJS.PartialArgs = {
-  required: true,
+const settings: TJS.PartialArgs = { required: true }
+
+// Load compiler options from tsconfig.json.
+const tsconfig = parseTsconfig('tsconfig.json')
+
+if (!tsconfig) {
+  throw new Error('Could not find tsconfig.json')
 }
 
-const compilerOptions: TJS.CompilerOptions = {
-  alwaysStrict: true,
-  strictNullChecks: true,
-}
+const compilerOptions: TsConfigJson.CompilerOptions =
+  tsconfig.compilerOptions ?? {}
 
-const sortObjectKeys = (key: string, value: unknown) => {
+const sortObjectKeys = (_key: string, value: unknown) => {
   if (!(value instanceof Object) || Array.isArray(value)) return value
-  return Object.keys(value).sort().reduce((sorted, key) => {
-    sorted[key] = value[key]
-    return sorted
-  }, {})
+
+  return Object.keys(value)
+    .sort()
+    .reduce<Record<string, unknown>>((sorted, key) => {
+      sorted[key] = (value as Record<string, unknown>)[key]
+      return sorted
+    }, {})
 }
 
 interface BuildSchema {
@@ -50,27 +56,47 @@ interface SchemaResult {
   schema: SchemaObject
 }
 
-const buildSchema = async ({ program, filename, type }: BuildSchema): Promise<SchemaResult> => {
-  const files = [
-    filename,
-  ]
+const buildSchema = async ({
+  program,
+  filename,
+  type,
+}: BuildSchema): Promise<SchemaResult> => {
+  const schema = TJS.generateSchema(program, type, settings, [filename])
+
+  if (!schema) {
+    throw new Error(
+      `Failed to generate JSON schema for type '${type}' in '${filename}'`,
+    )
+  }
+
   return {
     filename,
     type,
-    schema: TJS.generateSchema(program, type, settings, files)!,
+    schema: schema as SchemaObject,
   }
 }
 
-const writeSchemaJson = async ({ filename, schema }: { filename: string, schema: SchemaResult }) => {
-  return fs.writeFile(filename, JSON.stringify(schema.schema, sortObjectKeys, 2))
+const writeSchemaJson = async ({
+  filename,
+  schema,
+}: {
+  filename: string
+  schema: SchemaResult
+}) => {
+  await fs.mkdir(path.dirname(filename), { recursive: true })
+  await fs.writeFile(
+    filename,
+    JSON.stringify(schema.schema, sortObjectKeys, 2),
+  )
 }
 
 const toTypeDefinition = (filename: string) => {
   const parts = path.parse(filename)
+
   return path.format({
     ...parts,
     base: undefined,
-    ext: 'd.ts',
+    ext: '.d.ts',
   })
 }
 
@@ -80,77 +106,112 @@ interface WriteSchemaValidator {
   ref: string
 }
 
-const writeSchemaValidator = async ({ filename, schema, ref }: WriteSchemaValidator) => {
+const writeSchemaValidator = async ({
+  filename,
+  schema,
+  ref,
+}: WriteSchemaValidator) => {
   const ajv = new Ajv({
-    schemas: [schema.schema],
     code: { source: true, esm: true },
   })
+
+  ajv.addSchema(schema.schema, ref)
+
   const moduleCode = standaloneCode(ajv, {
-    [ref]: '#',
+    [ref]: ref,
   })
+
   await fs.mkdir(path.dirname(filename), { recursive: true })
-  await fs.writeFile(
-    filename,
-    moduleCode,
-  )
-  await writeSchemaValidatorType({
-    filename,
-    schema,
-    ref: ref,
-  })
+  await fs.writeFile(filename, moduleCode)
+
+  await writeSchemaValidatorType({ filename, schema, ref })
 }
 
-const writeSchemaValidatorType = async ({ filename, schema, ref: name }: WriteSchemaValidator) => {
-  const dir = path.relative(path.dirname(filename), path.dirname(schema.filename))
+const writeSchemaValidatorType = async ({
+  filename,
+  schema,
+  ref: name,
+}: WriteSchemaValidator) => {
+  const dir = path.relative(
+    path.dirname(filename),
+    path.dirname(schema.filename),
+  )
+
+  const importPath = `${dir.startsWith('..') ? '' : './'}${dir ? `${dir}/` : ''}${path.basename(schema.filename)}`
+
   await fs.writeFile(
     toTypeDefinition(filename),
     [
-      `import { ${schema.type} } from '${dir.startsWith('..') ? '' : './'}${dir ? `${dir}/` : ''}${path.basename(schema.filename)}'`,
-      ``,
+      `import type { ${schema.type} } from '${importPath}'`,
+      '',
       `export declare function ${name}(data: unknown): data is ${schema.type};`,
-      ``,
+      '',
     ].join('\n'),
   )
 }
 
-const validatorAction = async (input: string, type: string, output: string, ref: string) => {
+const validatorAction = async (
+  input: string,
+  type: string,
+  output: string,
+  ref: string,
+) => {
+  const filename = path.resolve(input)
+
   await writeSchemaValidator({
     schema: await buildSchema({
-      program: TJS.getProgramFromFiles([input], compilerOptions),
-      filename: path.resolve(input),
-      type: type,
+      program: TJS.getProgramFromFiles([filename], compilerOptions),
+      filename,
+      type,
     }),
     filename: path.resolve(output),
-    ref: ref,
+    ref,
   })
 }
 
-const jsonAction = async (input: string, type: string, output: string) => {
+const jsonAction = async (
+  input: string,
+  type: string,
+  output: string,
+) => {
+  const filename = path.resolve(input)
+
   await writeSchemaJson({
     schema: await buildSchema({
-      program: TJS.getProgramFromFiles([input], compilerOptions),
-      filename: path.resolve(input),
-      type: type,
+      program: TJS.getProgramFromFiles([filename], compilerOptions),
+      filename,
+      type,
     }),
     filename: path.resolve(output),
   })
 }
 
 const configAction = async (filename: string) => {
-  const config: (ValidatorConifg | JSONConfig)[] = JSON.parse(await fs.readFile(filename, 'utf-8'))
-  await Promise.all([
-    config.flatMap(async item => {
-      if (item.action == 'validator') {
-        await validatorAction(item.input, item.type, item.output, item.ref)
-      } else if (item.action == 'json') {
-        await jsonAction(item.input, item.type, item.output)
+  const config: (ValidatorConfig | JSONConfig)[] = JSON.parse(
+    await fs.readFile(filename, 'utf-8'),
+  )
+
+  await Promise.all(
+    config.map(async item => {
+      if (item.action === 'validator') {
+        await validatorAction(
+          item.input,
+          item.type,
+          item.output,
+          item.ref,
+        )
+      } else if (item.action === 'json') {
+        await jsonAction(
+          item.input,
+          item.type,
+          item.output,
+        )
       }
-    })
-  ])
+    }),
+  )
 }
 
-program
-  .name('build_json_schema')
+program.name('build_json_schema')
 
 program
   .command('validator <input> <type> <output> <ref>')

@@ -1,4 +1,4 @@
-import { Card } from "./v1"
+import { Card } from "./v1.ts"
 
 export interface Part {
   code: string

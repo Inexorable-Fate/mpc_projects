@@ -2,7 +2,7 @@ import { useContext } from 'react'
 import Badge from 'react-bootstrap/esm/Badge'
 import Button from 'react-bootstrap/esm/Button'
 import Stack from 'react-bootstrap/esm/Stack'
-import { FilterContext } from './FilteredProjectList'
+import { FilterContext } from './FilteredProjectList.tsx'
 
 
 export const ProjectTag = ({ tag }: { tag: string }) => {
